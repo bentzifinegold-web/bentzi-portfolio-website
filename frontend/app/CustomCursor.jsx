@@ -23,7 +23,7 @@ export default function CustomCursor() {
         position: 'fixed',
         top: 0,
         left: 0,
-        width: '40px',
+        width: '24px',
         height: 'auto',
         pointerEvents: 'none',
         zIndex: 9999,
