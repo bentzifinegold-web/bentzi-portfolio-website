@@ -9,19 +9,6 @@
   letter-spacing: 0.04em;
 }
 
-.name-split .name-first,
-.name-split .name-last {
-  display: inline-block;
-  transition: transform 0.35s ease, letter-spacing 0.35s ease;
-}
-.name-split:hover .name-first {
-  transform: translateX(-4px);
-  letter-spacing: 0.10em;
-}
-.name-split:hover .name-last {
-  transform: translateX(4px);
-  letter-spacing: 0.10em;
-}
 
 * {
   margin: 0;
