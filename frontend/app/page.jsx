@@ -91,8 +91,6 @@ const projects = [
     wordmarkPillStyle: { maxHeight: '30px' },
     content: [
       { type: 'image', src: '/images/slipstream/01-hero-front-three-quarter.jpg' },
-      { type: 'image', src: '/images/slipstream/07-louver-detail-crop.jpg' },
-      { type: 'image', src: '/images/slipstream/02-desk-scene-top-down.webp' },
       { type: 'text', label: 'The Brief', body: 'Our Product Design class visited the NB Center in Allentown, a collection of over 200 classic American cars from roughly the 1920s through the 1940s. The brief was to choose a car that was compelling in some way, photograph and 3D scan it, and use it as the basis for any product of our choosing.' },
       { type: 'image-pair', images: ['/images/slipstream/nb-center-side.jpg', '/images/slipstream/nb-center-grille.jpg', '/images/slipstream/nb-center-headlight.jpg'] },
       { type: 'text', label: 'The Car', body: 'The Graham Model 108 was an easy choice. Its sharknose grille, the way the hood sweeps forward and the whole car seems to lean into motion even standing still, felt like something worth spending time with. I started thinking about a lamp but landed on a clock, which felt more true to the period and more interesting as a design problem.' },
@@ -102,6 +100,8 @@ const projects = [
       { type: 'image', src: '/images/slipstream/05-studio-pair-white.jpg' },
       { type: 'image', src: '/images/slipstream/sketches-composite.png' },
       { type: 'text', label: 'The Clock Face', body: 'Rather than a traditional dial, the face uses two vertical sliders: one for hours, one for minutes. Each counts up and snaps back to the bottom when it reaches the top. The idea came from the manual controls and physical dials of the era. Everything in a 1940 car was mechanical and direct, and the timekeeping mechanism reflects that.' },
+      { type: 'image', src: '/images/slipstream/07-louver-detail-crop.jpg' },
+      { type: 'image', src: '/images/slipstream/02-desk-scene-top-down.webp' },
       { type: 'image', src: '/images/slipstream/sketches-new.jpg' },
     ],
 
