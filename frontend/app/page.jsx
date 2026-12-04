@@ -124,44 +124,6 @@ function ProjectCard({ project, onClick }) {
           onMouseEnter={() => setHovered(true)}
           onMouseLeave={() => setHovered(false)}
         >
-          {hasMultiple && (
-            <>
-              <img
-                src={project.images[2] || project.images[1]}
-                alt=""
-                style={{
-                  position: 'absolute',
-                  width: '75%',
-                  height: 'auto',
-                  top: '-5%',
-                  right: '-10%',
-                  objectFit: 'cover',
-                  opacity: hovered ? 1 : 0,
-                  transform: hovered ? 'translate(0,0) rotate(3deg)' : 'translate(10px, 10px) rotate(3deg)',
-                  transition: 'opacity 0.4s ease, transform 0.4s ease',
-                  zIndex: 1,
-                  boxShadow: '0 4px 24px rgba(0,0,0,0.08)',
-                }}
-              />
-              <img
-                src={project.images[1]}
-                alt=""
-                style={{
-                  position: 'absolute',
-                  width: '70%',
-                  height: 'auto',
-                  bottom: '-8%',
-                  left: '-8%',
-                  objectFit: 'cover',
-                  opacity: hovered ? 1 : 0,
-                  transform: hovered ? 'translate(0,0) rotate(-2deg)' : 'translate(-10px, 10px) rotate(-2deg)',
-                  transition: 'opacity 0.4s ease 0.05s, transform 0.4s ease 0.05s',
-                  zIndex: 1,
-                  boxShadow: '0 4px 24px rgba(0,0,0,0.08)',
-                }}
-              />
-            </>
-          )}
           <img
             src={project.images[0]}
             alt={project.title}
