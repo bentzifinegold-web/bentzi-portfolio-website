@@ -10,6 +10,12 @@ const montserrat = Montserrat({
 export const metadata = {
   title: 'Bentzi Finegold — Industrial Design',
   description: 'Industrial design portfolio — Lehigh University',
+  openGraph: {
+    title: 'Bentzi Finegold — Industrial Design',
+    description: 'Industrial design portfolio — Lehigh University',
+    url: 'https://www.bentzifinegold.com',
+    images: [{ url: '/images/slipstream/01-hero-front-three-quarter.jpg', width: 1200, height: 630 }],
+  },
 }
 
 export default function RootLayout({ children }) {
