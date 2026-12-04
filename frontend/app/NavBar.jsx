@@ -38,7 +38,7 @@ export default function NavBar() {
         display: 'flex',
         alignItems: 'center',
       }}>
-        <img src="/images/logo.webp" alt="" style={{ height: '18px', width: 'auto', display: 'block', opacity: 0.75 }} />
+        <img src="/images/logo.webp" alt="" style={{ height: '26px', width: 'auto', display: 'block', mixBlendMode: 'multiply' }} />
         <span className="name-first">Bentzi</span>
         <span className="name-last">Finegold</span>
       </Link>
