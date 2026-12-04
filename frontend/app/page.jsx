@@ -59,6 +59,7 @@ const projects = [
       { type: 'text', label: 'Testing and Refinement', body: 'Tested across a range of users: grandparents with arthritis, parents, siblings, and classmates. All found it significantly easier than a standard zipper tab. Feedback pointed to the flat, angular form feeling unfinished. The final version introduced rounded edges and filleted surfaces throughout. Significant iteration also went into the clip spring -- PLA deforms permanently after repeated flexing, so the geometry had to be tuned to maintain spring force across 30 to 40 uses without fatigue.' },
       { type: 'image', src: '/images/hitch/testing-flat-prototype.jpg' },
       { type: 'image', src: '/images/hitch/testing-mom.jpg' },
+      { type: 'text', label: 'Critique', body: 'Presenting Hitch at the final class critique.' },
       { type: 'image', src: '/images/hitch/crit.jpg' },
       { type: 'image', src: '/images/hitch/03-product-front.webp' },
       { type: 'image', src: '/images/hitch/02-in-use-hand.webp' },
