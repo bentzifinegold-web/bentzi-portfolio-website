@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect } from 'react'
 
 const projects = [
   {
@@ -356,37 +356,15 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
 export default function Home() {
   const [selected, setSelected] = useState(null)
   const [closing, setClosing] = useState(false)
-  const selectedRef = useRef(null)
-  const closingRef = useRef(false)
 
-  const closeModal = (fromPopstate = false) => {
-    if (closingRef.current || !selectedRef.current) return
-    closingRef.current = true
+  const closeModal = () => {
     setClosing(true)
-    setTimeout(() => {
-      setSelected(null)
-      setClosing(false)
-      selectedRef.current = null
-      closingRef.current = false
-    }, 200)
-    if (!fromPopstate) history.back()
-  }
-
-  const openModal = (project) => {
-    selectedRef.current = project
-    setSelected(project)
-    history.pushState({ modal: true }, '')
+    setTimeout(() => { setSelected(null); setClosing(false) }, 200)
   }
 
   useEffect(() => {
-    const handlePop = () => { if (selectedRef.current) closeModal(true) }
-    const handleNavHome = () => closeModal(false)
-    window.addEventListener('popstate', handlePop)
-    window.addEventListener('nav-home', handleNavHome)
-    return () => {
-      window.removeEventListener('popstate', handlePop)
-      window.removeEventListener('nav-home', handleNavHome)
-    }
+    window.addEventListener('nav-home', closeModal)
+    return () => window.removeEventListener('nav-home', closeModal)
   }, [])
 
   const idx = selected ? projects.findIndex(p => p.id === selected.id) : -1
@@ -394,7 +372,7 @@ export default function Home() {
   return (
     <main>
       {projects.map((p) => (
-        <ProjectCard key={p.id} project={p} onClick={() => openModal(p)} />
+        <ProjectCard key={p.id} project={p} onClick={() => setSelected(p)} />
       ))}
 
       {selected && (
