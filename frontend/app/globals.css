@@ -38,6 +38,7 @@ body {
   background-color: #ffffff;
   color: #111111;
   -webkit-font-smoothing: antialiased;
+  cursor: url('/images/cursor.png') 13 2, auto;
 }
 
 ::selection {

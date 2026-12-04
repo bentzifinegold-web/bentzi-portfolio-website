@@ -204,14 +204,6 @@ function CircleButton({ onClick, disabled, children }) {
 
 function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasNext }) {
   const [titleHovered, setTitleHovered] = useState(false)
-  const [logoOpacity, setLogoOpacity] = useState(1)
-
-  useEffect(() => {
-    setLogoOpacity(1)
-    const t1 = setTimeout(() => setLogoOpacity(0), 400)
-    return () => clearTimeout(t1)
-  }, [project])
-
   useEffect(() => {
     const handleKey = (e) => {
       if (e.key === 'Escape') onClose()
@@ -238,21 +230,6 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
       }}
       onClick={onClose}
     >
-      {/* Logo flash on open */}
-      <div style={{
-        position: 'fixed',
-        inset: 0,
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        pointerEvents: 'none',
-        zIndex: 550,
-        opacity: logoOpacity,
-        transition: logoOpacity === 0 ? 'opacity 0.5s ease' : 'none',
-      }}>
-        <img src="/images/logo.png" alt="" style={{ height: '80px', width: 'auto' }} />
-      </div>
-
       {/* Floating toolbar */}
       <div
         className="modal-pill"
