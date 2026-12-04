@@ -41,6 +41,7 @@ const projects = [
       { type: 'image', src: '/images/hitch/testing-prototype-early.jpg' },
       { type: 'text', label: 'The Reframe', body: 'The key question shifted: someone with limited dexterity wears this on their clothing every day. So what would you actually want on your jacket? That led to the giant zipper concept -- leaning into the object\'s identity rather than hiding it. If it has to be there, make it something worth having.' },
       { type: 'image', src: '/images/hitch/sketch-02-concept.jpg' },
+      { type: 'image', src: '/images/hitch/sketch-03-refined.jpg' },
       { type: 'text', label: 'Testing and Refinement', body: 'Tested with grandparents (arthritis), parents, siblings, and classmates. All found it significantly easier than a standard zipper tab. Feedback pointed to the flat, angular form feeling unfinished. The final version introduced rounded edges and filleted surfaces throughout. Significant iteration also went into the clip spring -- PLA deforms permanently after repeated flexing, so the geometry had to be tuned to maintain spring force across 30 to 40 uses without fatigue.' },
       { type: 'image', src: '/images/hitch/testing-flat-prototype.jpg' },
       { type: 'image', src: '/images/hitch/testing-mom.jpg' },
