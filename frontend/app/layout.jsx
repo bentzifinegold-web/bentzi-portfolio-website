@@ -8,11 +8,11 @@ const montserrat = Montserrat({
 })
 
 export const metadata = {
-  title: 'Bentzi Finegold -- Industrial Design',
-  description: 'Industrial design portfolio -- Lehigh University',
+  title: 'Bentzi Finegold',
+  description: 'Industrial design portfolio, Lehigh University',
   openGraph: {
-    title: 'Bentzi Finegold -- Industrial Design',
-    description: 'Industrial design portfolio -- Lehigh University',
+    title: 'Bentzi Finegold',
+    description: 'Industrial design portfolio, Lehigh University',
     url: 'https://www.bentzifinegold.com',
   },
 }
