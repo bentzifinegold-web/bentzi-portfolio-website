@@ -89,7 +89,6 @@ const projects = [
     wordmark: '/images/slipstream/00-wordmark.png',
     wordmarkPill: '/images/slipstream/00-wordmark-pill.png',
     wordmarkPillStyle: { maxHeight: '30px' },
-    dividers: [{ beforeIndex: 6, label: 'Earlier iteration' }],
     content: [
       { type: 'text', label: 'The Brief', body: 'Our Product Design class visited the NB Center in Allentown, a collection of over 200 classic American cars from roughly the 1920s through the 1940s. The brief was to choose a car that was compelling in some way, photograph and 3D scan it, and use it as the basis for any product of our choosing.' },
       { type: 'image-pair', images: ['/images/slipstream/nb-center-side.jpg', '/images/slipstream/nb-center-grille.jpg', '/images/slipstream/nb-center-headlight.jpg'] },
