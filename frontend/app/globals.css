@@ -167,9 +167,12 @@ main {
   .modal-mobile-desc { display: block !important; }
 
   /* About */
-  .about-layout { flex-direction: column !important; height: auto !important; overflow: visible !important; min-height: calc(100vh - 50px); }
-  .about-photo  { flex: none !important; height: 60vw !important; min-height: 220px; }
+  .about-layout { flex-direction: column !important; height: auto !important; overflow: hidden !important; min-height: calc(100vh - 50px); }
+  .about-photo  { flex: none !important; height: 70vw !important; min-height: 240px; width: 100% !important; overflow: hidden !important; }
   .about-text   { flex: none !important; padding: 40px 24px !important; justify-content: flex-start !important; }
+
+  /* Contact */
+  .contact-link { font-size: clamp(1.2rem, 6vw, 2.5rem) !important; }
 
   /* Photography */
   .photo-grid { flex-direction: column !important; }

@@ -2,13 +2,14 @@
 
 const linkStyle = {
   display: 'block',
-  fontSize: 'clamp(2rem, 4.5vw, 5rem)',
+  fontSize: 'clamp(1.4rem, 4.5vw, 5rem)',
   fontWeight: 700,
   color: '#111',
   textDecoration: 'none',
   letterSpacing: '-0.03em',
   lineHeight: 1,
   transition: 'opacity 0.2s',
+  wordBreak: 'break-all',
 }
 
 export default function ContactPage() {
