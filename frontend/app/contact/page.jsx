@@ -1,37 +1,44 @@
 'use client'
 
-import { motion } from 'framer-motion'
+const linkStyle = {
+  display: 'block',
+  fontSize: 'clamp(2rem, 4.5vw, 5rem)',
+  fontWeight: 700,
+  color: '#111',
+  textDecoration: 'none',
+  letterSpacing: '-0.03em',
+  lineHeight: 1,
+  transition: 'opacity 0.2s',
+}
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen px-8 py-12" style={{backgroundColor: '#1a1a18'}}>
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8 }}
-      >
-        <h1 className="text-sm font-bold uppercase tracking-widest mb-12" style={{color: '#6a6a5a'}}>Contact</h1>
+    <main style={{ minHeight: 'calc(100vh - 50px)', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', padding: '48px 32px', textAlign: 'center' }}>
 
+      <div style={{ marginBottom: '40px' }}>
         <a
           href="mailto:bentzifinegold@gmail.com"
-          className="block text-4xl md:text-5xl font-bold uppercase tracking-tight transition-opacity hover:opacity-60 mb-12"
-          style={{color: '#e8e4dc'}}
+          style={linkStyle}
+          onMouseEnter={e => e.currentTarget.style.opacity = '0.4'}
+          onMouseLeave={e => e.currentTarget.style.opacity = '1'}
         >
           bentzifinegold@gmail.com
         </a>
+      </div>
 
-        <div style={{borderTop: '1px solid rgba(255,255,255,0.08)', paddingTop: '3rem'}}>
-          <a
-            href="https://www.linkedin.com/in/bentzi-finegold-9004481b1/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm font-bold uppercase tracking-widest transition-opacity hover:opacity-60"
-            style={{color: '#6a6a5a'}}
-          >
-            LinkedIn ↗
-          </a>
-        </div>
-      </motion.div>
+      <div style={{ marginTop: '32px' }}>
+        <a
+          href="https://www.linkedin.com/in/bentzi-finegold-9004481b1/"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={linkStyle}
+          onMouseEnter={e => e.currentTarget.style.opacity = '0.4'}
+          onMouseLeave={e => e.currentTarget.style.opacity = '1'}
+        >
+          LinkedIn ↗
+        </a>
+      </div>
+
     </main>
   )
 }
