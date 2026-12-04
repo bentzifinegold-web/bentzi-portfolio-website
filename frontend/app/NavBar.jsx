@@ -34,8 +34,11 @@ export default function NavBar() {
         left: '50%',
         transform: 'translateX(-50%)',
         letterSpacing: '0.08em',
-        gap: '0.3em',
+        gap: '0.5em',
+        display: 'flex',
+        alignItems: 'center',
       }}>
+        <img src="/images/logo.webp" alt="" style={{ height: '18px', width: 'auto', display: 'block', opacity: 0.75 }} />
         <span className="name-first">Bentzi</span>
         <span className="name-last">Finegold</span>
       </Link>
