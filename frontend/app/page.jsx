@@ -97,15 +97,15 @@ const projects = [
       { type: 'image', src: '/images/slipstream/nb-center-headlight.jpg' },
       { type: 'text', label: 'The Car', body: 'The Graham Model 108 was an easy choice. Its sharknose grille, the way the hood sweeps forward and the whole car seems to lean into motion even standing still, felt like something worth spending time with. I started thinking about a lamp but landed on a clock, which felt more true to the period and more interesting as a design problem.' },
       { type: 'image', src: '/images/slipstream/09-research-spread-11x17.webp' },
+      { type: 'text', label: 'Form', body: 'The defining quality of the Graham is its forward momentum. Early iterations did not capture it well and ended up feeling like they were tipping backward. The final form commits to that forward rake more fully, pulling the silhouette in the direction the car always seemed to be going. The louver detailing along the side references the hood vents on the original.' },
+      { type: 'text', label: 'Earlier Iteration', body: 'The first version sat too upright and read as static. The form needed to commit harder to the forward lean of the source material.' },
+      { type: 'image-pair', images: ['/images/slipstream/04-desk-scene-wood.jpg', '/images/slipstream/05-studio-pair-white.jpg'] },
       { type: 'image', src: '/images/slipstream/sketches-new.jpg' },
       { type: 'image', src: '/images/slipstream/sketches-composite.png' },
-      { type: 'text', label: 'Form', body: 'The defining quality of the Graham is its forward momentum. Early iterations did not capture it well and ended up feeling like they were tipping backward. The final form commits to that forward rake more fully, pulling the silhouette in the direction the car always seemed to be going. The louver detailing along the side references the hood vents on the original.' },
       { type: 'text', label: 'The Clock Face', body: 'Rather than a traditional dial, the face uses two vertical sliders: one for hours, one for minutes. Each counts up and snaps back to the bottom when it reaches the top. The idea came from the manual controls and physical dials of the era. Everything in a 1940 car was mechanical and direct, and the timekeeping mechanism reflects that.' },
       { type: 'image', src: '/images/slipstream/01-hero-front-three-quarter.jpg' },
       { type: 'image', src: '/images/slipstream/07-louver-detail-crop.jpg' },
       { type: 'image', src: '/images/slipstream/02-desk-scene-top-down.webp' },
-      { type: 'image', src: '/images/slipstream/04-desk-scene-wood.jpg' },
-      { type: 'image', src: '/images/slipstream/05-studio-pair-white.jpg' },
     ],
 
   },
@@ -350,6 +350,15 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
         </div>
 
         {(project.content || project.images.map(src => ({ type: 'image', src }))).map((item, i) => {
+          if (item.type === 'image-pair') {
+            return (
+              <div key={i} style={{ display: 'flex', gap: '8px', marginBottom: '8px' }}>
+                {item.images.map((src, j) => (
+                  <img key={j} src={src} alt="" style={{ width: '50%', height: 'auto', display: 'block' }} />
+                ))}
+              </div>
+            )
+          }
           if (item.type === 'text') {
             return (
               <div key={i} style={{ margin: '40px 0 32px', paddingLeft: '20px', borderLeft: '1px solid #C8C8C8' }}>
