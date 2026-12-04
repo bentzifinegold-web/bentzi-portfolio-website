@@ -139,17 +139,9 @@ function ProjectCard({ project, onClick }) {
             }}
           />
         </div>
-        <div className="card-image-wrapper" style={{
-          width: '45%',
-          display: 'flex',
-          justifyContent: 'space-between',
-          marginTop: '20px',
-          fontSize: '11px',
-          letterSpacing: '0.03em',
-          color: '#999',
-        }}>
-          <span style={{ color: '#111', fontWeight: 500 }}>{project.title}</span>
-          <span>{project.year} · {project.subtitle}</span>
+        <div className="card-image-wrapper" style={{ width: '45%', marginTop: '16px' }}>
+          <div style={{ fontSize: '14px', fontWeight: 500, color: '#111', letterSpacing: '-0.01em' }}>{project.title}</div>
+          <div style={{ fontSize: '11px', color: '#999', letterSpacing: '0.03em', marginTop: '3px' }}>{project.year} · {project.subtitle}</div>
         </div>
       </div>
     </div>
@@ -393,6 +385,9 @@ export default function Home() {
 
   return (
     <main>
+      <div style={{ textAlign: 'center', padding: '80px 24px 0', fontSize: '15px', color: '#555', lineHeight: 1.7 }}>
+        I'm Bentzi, an Industrial Design student at Lehigh University.
+      </div>
       {projects.map((p) => (
         <ProjectCard key={p.id} project={p} onClick={() => openModal(p)} />
       ))}
