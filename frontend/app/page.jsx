@@ -100,12 +100,12 @@ const projects = [
       { type: 'text', label: 'Form', body: 'The defining quality of the Graham is its forward momentum. Early iterations did not capture it well and ended up feeling like they were tipping backward. The final form commits to that forward rake more fully, pulling the silhouette in the direction the car always seemed to be going. The louver detailing along the side references the hood vents on the original.' },
       { type: 'text', label: 'Earlier Iteration', body: 'The first version did not lean forward enough. Compared to the final, it feels like it is tipping back rather than pushing forward.' },
       { type: 'image', src: '/images/slipstream/05-studio-pair-white.jpg' },
-      { type: 'image', src: '/images/slipstream/sketches-new.jpg' },
       { type: 'image', src: '/images/slipstream/sketches-composite.png' },
       { type: 'text', label: 'The Clock Face', body: 'Rather than a traditional dial, the face uses two vertical sliders: one for hours, one for minutes. Each counts up and snaps back to the bottom when it reaches the top. The idea came from the manual controls and physical dials of the era. Everything in a 1940 car was mechanical and direct, and the timekeeping mechanism reflects that.' },
       { type: 'image', src: '/images/slipstream/01-hero-front-three-quarter.jpg' },
       { type: 'image', src: '/images/slipstream/07-louver-detail-crop.jpg' },
       { type: 'image', src: '/images/slipstream/02-desk-scene-top-down.webp' },
+      { type: 'image', src: '/images/slipstream/sketches-new.jpg' },
     ],
 
   },
