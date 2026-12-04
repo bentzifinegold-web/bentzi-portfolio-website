@@ -1,6 +1,7 @@
 import './globals.css'
 import { Montserrat } from 'next/font/google'
 import NavBar from './NavBar'
+import CustomCursor from './CustomCursor'
 
 const montserrat = Montserrat({
   subsets: ['latin'],
@@ -21,6 +22,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={montserrat.className} style={{ backgroundColor: '#fff', color: '#111' }}>
+        <CustomCursor />
         <NavBar />
         <div style={{ paddingTop: '50px' }}>
           {children}
