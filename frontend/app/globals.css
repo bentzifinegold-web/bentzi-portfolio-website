@@ -27,6 +27,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  cursor: url('/images/cursor.png') 13 2, auto !important;
 }
 
 html {
