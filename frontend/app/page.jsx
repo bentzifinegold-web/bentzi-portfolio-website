@@ -33,6 +33,21 @@ const projects = [
       '/images/hitch/01-context-jacket.webp',
       '/images/hitch/04-product-angle.webp',
     ],
+    content: [
+      { type: 'text', label: 'The Problem', body: 'EasyZip, the dominant zipper pull aid, required a zip tie to attach, had a finger loop too small for arthritic hands, and needed five different sizes to fit different zipper tabs. The core problem was unsolved: people with limited dexterity still needed to fumble with hardware just to put on a jacket.' },
+      { type: 'image', src: '/images/hitch/sketch-01-mechanisms.jpg' },
+      { type: 'text', label: 'First Direction', body: 'The first approach was a clip-on mechanism that would snap onto any zipper tab without tools. Early sketches explored C-clamp and spring-loaded geometries. In testing, none held reliably across different tab thicknesses, and the clip geometry that worked for one zipper failed on another. A carabiner-style gate solved the attachment problem, but the form was purely functional with no thought given to what it would feel like to wear all day.' },
+      { type: 'image', src: '/images/hitch/sketch-02-concept.jpg' },
+      { type: 'text', label: 'The Reframe', body: 'The key question shifted: someone with limited dexterity wears this on their clothing every day. So what would you actually want on your jacket? That led to the giant zipper concept -- leaning into the object\'s identity rather than hiding it. If it has to be there, make it something worth having.' },
+      { type: 'image', src: '/images/hitch/sketch-03-form.jpg' },
+      { type: 'image', src: '/images/hitch/sketch-04-refined.jpg' },
+      { type: 'text', label: 'Testing and Refinement', body: 'Tested with grandparents (arthritis), parents, siblings, and classmates. All found it significantly easier than a standard zipper tab. Feedback pointed to the flat, angular form feeling unfinished. The final version introduced rounded edges and filleted surfaces throughout. Significant iteration also went into the clip spring -- PLA deforms permanently after repeated flexing, so the geometry had to be tuned to maintain spring force across 30 to 40 uses without fatigue.' },
+      { type: 'image', src: '/images/hitch/03-product-front.webp' },
+      { type: 'image', src: '/images/hitch/02-in-use-hand.webp' },
+      { type: 'image', src: '/images/hitch/05-flat-lay-colors.webp' },
+      { type: 'image', src: '/images/hitch/01-context-jacket.webp' },
+      { type: 'image', src: '/images/hitch/04-product-angle.webp' },
+    ],
   },
   {
     id: 3,
@@ -298,29 +313,38 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
           <p style={{ fontSize: '12px', lineHeight: '1.8', color: '#555' }}>{project.description}</p>
         </div>
 
-        {project.images.map((src, i) => (
-          <div key={i}>
-            {project.dividers?.find(d => d.beforeIndex === i) && (
-              <div style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '12px',
-                margin: '32px 0 16px',
-              }}>
-                <div style={{ flex: 1, height: '1px', backgroundColor: '#BDBDBD' }} />
-                <span style={{ fontSize: '10px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#555', whiteSpace: 'nowrap', fontWeight: 500 }}>
-                  {project.dividers.find(d => d.beforeIndex === i).label}
-                </span>
-                <div style={{ flex: 1, height: '1px', backgroundColor: '#BDBDBD' }} />
+        {(project.content || project.images.map(src => ({ type: 'image', src }))).map((item, i) => {
+          if (item.type === 'text') {
+            return (
+              <div key={i} style={{ margin: '40px 0 32px', paddingLeft: '20px', borderLeft: '1px solid #C8C8C8' }}>
+                {item.label && (
+                  <div style={{ fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '10px' }}>
+                    {item.label}
+                  </div>
+                )}
+                <p style={{ fontSize: '13px', lineHeight: '1.85', color: '#444' }}>{item.body}</p>
               </div>
-            )}
-            <img
-              src={src}
-              alt={`${project.title} ${i + 1}`}
-              style={{ width: '100%', height: 'auto', display: 'block', marginBottom: '16px' }}
-            />
-          </div>
-        ))}
+            )
+          }
+          return (
+            <div key={i}>
+              {project.dividers?.find(d => d.beforeIndex === i) && (
+                <div style={{ display: 'flex', alignItems: 'center', gap: '12px', margin: '32px 0 16px' }}>
+                  <div style={{ flex: 1, height: '1px', backgroundColor: '#BDBDBD' }} />
+                  <span style={{ fontSize: '10px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#555', whiteSpace: 'nowrap', fontWeight: 500 }}>
+                    {project.dividers.find(d => d.beforeIndex === i).label}
+                  </span>
+                  <div style={{ flex: 1, height: '1px', backgroundColor: '#BDBDBD' }} />
+                </div>
+              )}
+              <img
+                src={item.src}
+                alt={`${project.title} ${i + 1}`}
+                style={{ width: '100%', height: 'auto', display: 'block', marginBottom: '16px' }}
+              />
+            </div>
+          )
+        })}
       </div>
     </div>
   )
