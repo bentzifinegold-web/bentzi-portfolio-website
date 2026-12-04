@@ -26,7 +26,7 @@ export default function RootLayout({ children }) {
           {children}
         </div>
         <footer style={{ display: 'flex', justifyContent: 'center', padding: '48px 0 40px' }}>
-          <img src="/images/logo.png" alt="" style={{ height: '32px', width: 'auto', opacity: 0.2 }} />
+          <img src="/images/logo.png" alt="" style={{ height: '32px', width: 'auto', opacity: 0.6 }} />
         </footer>
       </body>
     </html>
