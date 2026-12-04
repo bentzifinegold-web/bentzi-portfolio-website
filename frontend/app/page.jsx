@@ -92,6 +92,7 @@ const projects = [
     dividers: [{ beforeIndex: 6, label: 'Earlier iteration' }],
     content: [
       { type: 'text', label: 'The Brief', body: 'The class visited the NB Center in Allentown, a collection of over 200 classic American cars from roughly the 1920s through the 1940s. The brief was to choose a car that was compelling in some way, photograph and 3D scan it, and use it as the basis for any product of our choosing.' },
+      { type: 'image', src: '/images/slipstream/nb-center-side.jpg' },
       { type: 'image', src: '/images/slipstream/nb-center-grille.jpg' },
       { type: 'image', src: '/images/slipstream/nb-center-headlight.jpg' },
       { type: 'text', label: 'The Car', body: 'The Graham Model 108 was an easy choice. Its sharknose grille, the way the hood sweeps forward and the whole car seems to lean into motion even standing still, felt like something worth spending time with. I started thinking about a lamp but landed on a clock, which felt more true to the period and more interesting as a design problem.' },
