@@ -49,7 +49,7 @@ img {
   display: block;
 }
 
-/* Circle button — icon only */
+/* Circle button -- icon only */
 .btn-circle {
   width: 28px;
   height: 28px;
@@ -103,7 +103,7 @@ img {
   transform: rotate(45deg) translate(2px, -2px);
 }
 
-/* Pill button — text or mixed */
+/* Pill button -- text or mixed */
 .btn-pill {
   display: inline-flex;
   align-items: center;
@@ -156,7 +156,7 @@ main {
 
 /* ---- Mobile ---- */
 @media (max-width: 768px) {
-  /* Home — project cards */
+  /* Home -- project cards */
   .card-image-wrapper { width: 80% !important; }
 
   /* Modal */
@@ -175,6 +175,6 @@ main {
   .photo-grid { flex-direction: column !important; }
   .photo-grid > div { flex: none !important; }
 
-  /* NavBar name — tighten on small screens */
+  /* NavBar name -- tighten on small screens */
   .name-split { font-size: 10px !important; }
 }

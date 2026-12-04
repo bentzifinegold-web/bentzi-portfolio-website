@@ -267,7 +267,7 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
         <CircleButton onClick={onClose}>✕</CircleButton>
       </div>
 
-      {/* Fixed description — left side */}
+      {/* Fixed description -- left side */}
       <div
         className="modal-sidebar"
         style={{

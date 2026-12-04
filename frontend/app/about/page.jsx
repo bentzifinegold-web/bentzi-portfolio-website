@@ -2,7 +2,7 @@ export default function AboutPage() {
   return (
     <main className="about-layout" style={{ height: 'calc(100vh - 50px)', display: 'flex', overflow: 'hidden' }}>
 
-      {/* Text — centered in left half */}
+      {/* Text -- centered in left half */}
       <div className="about-text" style={{
         flex: 1,
         display: 'flex',
@@ -26,7 +26,7 @@ export default function AboutPage() {
         </div>
       </div>
 
-      {/* Photo — right half, full height */}
+      {/* Photo -- right half, full height */}
       <div className="about-photo" style={{ flex: 1, position: 'relative' }}>
         <img
           src="/images/bentzi-headshot.jpg"
