@@ -34,7 +34,7 @@ const projects = [
       '/images/hitch/04-product-angle.webp',
     ],
     content: [
-      { type: 'text', label: 'The Problem', body: 'EasyZip, the dominant zipper pull aid, required a zip tie to attach, had a finger loop too small for arthritic hands, and needed five different sizes to fit different zipper tabs. The core problem was unsolved: people with limited dexterity still needed to fumble with hardware just to put on a jacket.' },
+      { type: 'text', label: 'The Problem', body: 'EasyZip, the dominant 3D-printed zipper pull aid, required a zip tie to attach, had a finger loop too small for arthritic hands, and needed five different sizes to fit different zipper tabs. The core problem was unsolved: people with limited dexterity still needed to fumble with hardware just to put on a jacket.' },
       { type: 'image', src: '/images/hitch/easyzip-problem.jpg' },
       { type: 'image', src: '/images/hitch/sketch-01-mechanisms.jpg' },
       { type: 'text', label: 'First Direction', body: 'The first approach was a clip-on mechanism that would snap onto any zipper tab without tools. Early sketches explored C-clamp and spring-loaded geometries. In testing, none held reliably across different tab thicknesses, and the clip geometry that worked for one zipper failed on another. A carabiner-style gate solved the attachment problem, but the form was purely functional with no thought given to what it would feel like to wear all day.' },
