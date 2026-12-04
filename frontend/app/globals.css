@@ -83,12 +83,6 @@ img {
   transition: transform 0.25s cubic-bezier(0.34, 1.4, 0.64, 1);
   margin-right: 2px;
 }
-.btn-circle:hover:not(:disabled) .chevron-left {
-  transform: rotate(45deg) translate(-2px, 2px);
-}
-.btn-circle:hover:not(:disabled) .chevron-right {
-  transform: rotate(45deg) translate(2px, -2px);
-}
 
 /* Pill button -- text or mixed */
 .btn-pill {
