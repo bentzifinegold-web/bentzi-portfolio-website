@@ -73,7 +73,7 @@ const projects = [
   {
     id: 3,
     title: 'Slipstream',
-    tagline: 'Drawn from a 1940 Graham Model 108',
+    tagline: 'A desk clock drawn from a 1940 Graham Model 108',
     year: '2026',
     subtitle: 'Desk Clock',
     description: 'A desk clock drawn from the 1940 Graham Model 108 Sharknose. Two sliding indicators replace the traditional face: one for hours, one for minutes. Manual, period-specific, Riviera Blue.',
