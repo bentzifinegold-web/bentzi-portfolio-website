@@ -407,7 +407,7 @@ export default function Home() {
   return (
     <main>
       <div style={{ textAlign: 'center', padding: '80px 24px 0', fontSize: '15px', color: '#555', lineHeight: 1.7 }}>
-        A design student making things, messing them up, and redesigning.
+        Hi, I'm Bentzi. A design student making things, messing them up, and redesigning.
       </div>
       {projects.map((p) => (
         <ProjectCard key={p.id} project={p} onClick={() => openModal(p)} />
