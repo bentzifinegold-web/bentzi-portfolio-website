@@ -147,7 +147,7 @@ function ProjectCard({ project, onClick }) {
               top: '12px',
               left: '12px',
               zIndex: 3,
-              backgroundColor: 'rgba(255,255,255,0.10)',
+              backgroundColor: 'rgba(255,255,255,0.30)',
               padding: '5px 10px',
               fontSize: '11px',
               letterSpacing: '0.01em',
