@@ -6,6 +6,7 @@ const projects = [
   {
     id: 2,
     title: 'Ascent',
+    tagline: 'A hand stretcher for rock climbers',
     year: '2025',
     subtitle: 'Climbing Hand Stretcher',
     description: 'Ascent is a hand stretcher designed for rock climbers: to warm up before a session, manage fatigue mid-climb, and recover after. Its lasercut chipboard lattice massages and stretches the hand to restore grip strength.',
@@ -33,6 +34,7 @@ const projects = [
   {
     id: 4,
     title: 'Hitch',
+    tagline: 'A zipper pull aid for limited hand mobility',
     year: '2026',
     subtitle: 'Zipper Pull Aid',
     description: 'Hitch is a 3D-printed zipper pull extension for people with limited hand mobility. It clips onto any existing zipper tab and provides a large, easy-to-grip handle, restoring independence with everyday clothing.',
@@ -71,6 +73,7 @@ const projects = [
   {
     id: 3,
     title: 'Slipstream',
+    tagline: 'A desk clock drawn from a 1940 streamlined car',
     year: '2026',
     subtitle: 'Desk Clock',
     description: 'A desk clock drawn from the 1940 Graham Model 108 Sharknose. Two sliding indicators replace the traditional face: one for hours, one for minutes. Manual, period-specific, Riviera Blue.',
@@ -138,6 +141,24 @@ function ProjectCard({ project, onClick }) {
               transition: 'box-shadow 0.3s, transform 0.4s cubic-bezier(0.34, 1.2, 0.64, 1)',
             }}
           />
+          {project.tagline && (
+            <div style={{
+              position: 'absolute',
+              top: '12px',
+              left: '12px',
+              zIndex: 3,
+              backgroundColor: 'rgba(255,255,255,0.92)',
+              padding: '5px 10px',
+              fontSize: '11px',
+              letterSpacing: '0.01em',
+              color: '#111',
+              opacity: hovered ? 1 : 0,
+              transition: 'opacity 0.25s ease',
+              pointerEvents: 'none',
+            }}>
+              {project.tagline}
+            </div>
+          )}
         </div>
         <div className="card-image-wrapper" style={{ width: '45%', marginTop: '16px' }}>
           <div style={{ fontSize: '14px', fontWeight: 500, color: '#111', letterSpacing: '-0.01em' }}>{project.title}</div>
