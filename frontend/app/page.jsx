@@ -37,6 +37,7 @@ const projects = [
     title: 'Hitch',
     tagline: 'A zipper pull aid for limited hand mobility',
     wordmarkHeaderHeight: '68px',
+    wordmarkHeaderOffset: '-24px',
     year: '2026',
     subtitle: 'Zipper Pull Aid',
     description: 'Hitch is a 3D-printed zipper pull extension for people with limited hand mobility. It clips onto any existing zipper tab and provides a large, easy-to-grip handle, restoring independence with everyday clothing.',
@@ -266,7 +267,7 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
         {/* Project intro header */}
         <div style={{ marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #D8D8D8' }}>
           {project.wordmark ? (
-            <img src={project.wordmark} alt={project.title} style={{ height: project.wordmarkHeaderHeight || '44px', width: 'auto', display: 'block', marginBottom: '20px' }} />
+            <img src={project.wordmark} alt={project.title} style={{ height: project.wordmarkHeaderHeight || '44px', width: 'auto', display: 'block', marginBottom: '20px', marginLeft: project.wordmarkHeaderOffset || '0px' }} />
           ) : (
             <div style={{ fontSize: '20px', fontWeight: 600, color: '#111', marginBottom: '16px' }}>{project.title}</div>
           )}
