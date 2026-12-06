@@ -254,33 +254,6 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
         <CircleButton onClick={onClose}>✕</CircleButton>
       </div>
 
-      {/* Fixed description -- left side */}
-      <div
-        className="modal-sidebar"
-        style={{
-          position: 'fixed',
-          left: '40px',
-          top: '50%',
-          transform: 'translateY(-50%)',
-          width: '180px',
-          zIndex: 550,
-          borderLeft: '1px solid #D0D0D0',
-          paddingLeft: '20px',
-        }}
-        onClick={e => e.stopPropagation()}
-      >
-        <div style={{ fontSize: '11px', letterSpacing: '0.03em', color: '#555', marginBottom: '8px', fontWeight: 500 }}>
-          {project.year} · {project.subtitle}
-        </div>
-        {project.wordmark ? (
-          <img src={project.wordmark} alt={project.title} style={{ width: '100%', height: 'auto', display: 'block', marginBottom: '16px', ...project.wordmarkStyle }} />
-        ) : (
-          <div style={{ fontSize: '13px', fontWeight: 500, color: '#111', marginBottom: '16px' }}>
-            {project.title}
-          </div>
-        )}
-      </div>
-
       {/* Scrollable images */}
       <div
         className="hide-scrollbar modal-scroll"
@@ -289,6 +262,11 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
       >
         {/* Project intro header */}
         <div style={{ marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #D8D8D8' }}>
+          {project.wordmark ? (
+            <img src={project.wordmark} alt={project.title} style={{ height: 'auto', maxHeight: '36px', width: 'auto', display: 'block', marginBottom: '20px', ...project.wordmarkStyle }} />
+          ) : (
+            <div style={{ fontSize: '20px', fontWeight: 600, color: '#111', marginBottom: '16px' }}>{project.title}</div>
+          )}
           <p style={{ fontSize: 'clamp(16px, 2.2vw, 20px)', fontWeight: 500, color: '#111', lineHeight: 1.5, marginBottom: '28px' }}>
             {project.description}
           </p>
