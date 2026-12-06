@@ -7,6 +7,7 @@ const projects = [
     id: 2,
     title: 'Ascent',
     tagline: 'A hand stretcher for rock climbers',
+    wordmarkHeaderHeight: '44px',
     year: '2025',
     subtitle: 'Climbing Hand Stretcher',
     description: 'Ascent is a hand stretcher designed for rock climbers: to warm up before a session, manage fatigue mid-climb, and recover after. Its lasercut chipboard lattice massages and stretches the hand to restore grip strength.',
@@ -35,6 +36,7 @@ const projects = [
     id: 4,
     title: 'Hitch',
     tagline: 'A zipper pull aid for limited hand mobility',
+    wordmarkHeaderHeight: '68px',
     year: '2026',
     subtitle: 'Zipper Pull Aid',
     description: 'Hitch is a 3D-printed zipper pull extension for people with limited hand mobility. It clips onto any existing zipper tab and provides a large, easy-to-grip handle, restoring independence with everyday clothing.',
@@ -74,6 +76,7 @@ const projects = [
     id: 3,
     title: 'Slipstream',
     tagline: 'A desk clock drawn from a 1940 Graham Model 108',
+    wordmarkHeaderHeight: '64px',
     year: '2026',
     subtitle: 'Desk Clock',
     description: 'A desk clock drawn from the 1940 Graham Model 108 Sharknose. Two sliding indicators replace the traditional face: one for hours, one for minutes. Manual, period-specific, Riviera Blue.',
@@ -263,7 +266,7 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
         {/* Project intro header */}
         <div style={{ marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #D8D8D8' }}>
           {project.wordmark ? (
-            <img src={project.wordmark} alt={project.title} style={{ height: '44px', width: 'auto', display: 'block', marginBottom: '20px' }} />
+            <img src={project.wordmark} alt={project.title} style={{ height: project.wordmarkHeaderHeight || '44px', width: 'auto', display: 'block', marginBottom: '20px' }} />
           ) : (
             <div style={{ fontSize: '20px', fontWeight: 600, color: '#111', marginBottom: '16px' }}>{project.title}</div>
           )}
