@@ -290,19 +290,6 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
         style={{ maxWidth: '680px', width: '100%', overflowY: 'auto', maxHeight: 'calc(100vh - 168px)' }}
         onClick={e => e.stopPropagation()}
       >
-        {/* Mobile-only description */}
-        <div className="modal-mobile-desc" style={{ display: 'none', paddingBottom: '20px', marginBottom: '4px', borderBottom: '1px solid #D0D0D0' }}>
-          <div style={{ fontSize: '11px', letterSpacing: '0.03em', color: '#555', marginBottom: '8px', fontWeight: 500 }}>
-            {project.year} · {project.subtitle}
-          </div>
-          {project.wordmark ? (
-            <img src={project.wordmark} alt={project.title} style={{ width: '60%', height: 'auto', display: 'block', marginBottom: '12px' }} />
-          ) : (
-            <div style={{ fontSize: '13px', fontWeight: 500, color: '#111', marginBottom: '12px' }}>{project.title}</div>
-          )}
-          <p style={{ fontSize: '12px', lineHeight: '1.8', color: '#555' }}>{project.description}</p>
-        </div>
-
         {/* Project intro header */}
         <div style={{ marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #D8D8D8' }}>
           <p style={{ fontSize: 'clamp(16px, 2.2vw, 20px)', fontWeight: 500, color: '#111', lineHeight: 1.5, marginBottom: '28px' }}>

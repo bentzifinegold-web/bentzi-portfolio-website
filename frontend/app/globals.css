@@ -145,7 +145,7 @@ main {
   .modal-pill  { top: 14px !important; }
   .modal-sidebar { display: none !important; }
   .modal-scroll  { max-width: 100% !important; max-height: calc(100vh - 90px) !important; }
-  .modal-mobile-desc { display: block !important; }
+
 
   /* About */
   .about-layout { flex-direction: column !important; height: auto !important; overflow: hidden !important; min-height: calc(100vh - 50px); }
