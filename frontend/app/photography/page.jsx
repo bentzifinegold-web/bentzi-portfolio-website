@@ -11,7 +11,6 @@ const images = [
   { id: 6,  src: '/images/DJI_0289-EDIT-EDIT-2.jpg' },
   { id: 7,  src: '/images/DJI_0496.jpg' },
   { id: 8,  src: '/images/IDG_20260308_185709_138.jpg' },
-  { id: 9,  src: '/images/IDG_20260308_185751_149.jpg' },
   { id: 11, src: '/images/IMG_0484_Original.JPG' },
   { id: 12, src: '/images/dji_fly_20240509_142858_204_1715257764381_photo_optimized.jpg' },
   { id: 13, src: '/images/dji_fly_20240512_164816_234_1715525309985_photo_optimized.jpg' },
@@ -19,6 +18,9 @@ const images = [
   { id: 17, src: '/images/dji_fly_20240811_084250_326_1723380215869_photo_optimized.jpg' },
   { id: 16, src: '/images/dji_fly_20240804_105852_309_1722783539639_photo_optimized.jpg' },
   { id: 15, src: '/images/dji_fly_20240804_105736_307_1722783467519_photo_optimized.jpg' },
+  { id: 18, src: '/images/photo-beach.jpg' },
+  { id: 19, src: '/images/photo-marsh.jpg' },
+  { id: 20, src: '/images/photo-sandbar.jpg' },
 ]
 
 function Lightbox({ image, onClose }) {
