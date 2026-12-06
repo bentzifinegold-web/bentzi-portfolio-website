@@ -37,7 +37,7 @@ const projects = [
     title: 'Hitch',
     tagline: 'A zipper pull aid for limited hand mobility',
     wordmarkHeaderHeight: '68px',
-    wordmarkHeaderOffset: '-31px',
+    wordmarkHeaderOffset: '-33px',
     year: '2026',
     subtitle: 'Zipper Pull Aid',
     description: 'Hitch is a 3D-printed zipper pull extension for people with limited hand mobility. It clips onto any existing zipper tab and provides a large, easy-to-grip handle, restoring independence with everyday clothing.',
