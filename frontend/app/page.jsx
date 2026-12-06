@@ -279,9 +279,6 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
             {project.title}
           </div>
         )}
-        <p style={{ fontSize: '12px', lineHeight: '1.8', color: '#555' }}>
-          {project.description}
-        </p>
       </div>
 
       {/* Scrollable images */}
