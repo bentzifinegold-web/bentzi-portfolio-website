@@ -16,6 +16,11 @@ const projects = [
     images: ['/images/IMG_8330.jpg', '/images/ascent-packaging-back.jpg', '/images/ascent-sketches.png', '/images/ascent-refined-sketches.webp', '/images/ascent-hand-flat.jpg', '/images/ascent-hand-squeeze.jpg', '/images/ascent-lifestyle.jpg', '/images/ascent-context.jpg'],
     wordmark: '/images/ascent-wordmark.webp',
     wordmarkPillStyle: { maxHeight: '7px' },
+    columns: [
+      { label: 'The Brief', body: 'A fidget product with a secondary functional use, made entirely from laser-cut chipboard. We gravitated toward climbers immediately -- they spend a lot of time managing hand fatigue with nothing on the market to help.' },
+      { label: 'The Problem', body: 'Climbers have no good way to stretch or decompress their hands mid-session. Most tools are too bulky to carry to the wall, and nothing designed for it existed.' },
+      { label: 'The Outcome', body: 'A hand stretcher shaped like a climbing hold, designed to clip to a harness and use mid-belay. The 45-degree lattice flexes with the hand and resists lateral collapse.' },
+    ],
     content: [
       { type: 'image', src: '/images/IMG_8330.jpg' },
       { type: 'text', label: 'The Brief', body: 'The brief was a fidget product with a secondary functional use, made entirely from laser-cut chipboard. My partner is a competitive climber and I enjoy it recreationally, and we kept coming back to the same observation: climbers spend a lot of time managing hand fatigue and stiffness, and nothing designed for the wall actually addresses it well.' },
@@ -45,6 +50,11 @@ const projects = [
     techniques: ['Assistive Design', 'Rapid Prototyping', 'Digital Manufacturing'],
     wordmark: '/images/hitch/00-wordmark.png',
     wordmarkStyle: { marginLeft: '-25px', width: 'calc(100% + 25px)' },
+    columns: [
+      { label: 'The Brief', body: 'Design an assistive product for people with limited hand mobility. The dominant solution on the market -- EasyZip -- required tools to attach, was hard to grip, and came in five sizes just to fit different zippers.' },
+      { label: 'The Problem', body: 'People with arthritis or limited dexterity struggle with standard zipper tabs. Existing aids were either too fiddly to put on or too visually awkward to want to wear every day.' },
+      { label: 'The Outcome', body: 'A clip-on zipper pull that fits any tab without tools and provides a large, easy-to-grip handle. The final form leaned into the zipper\'s identity rather than hiding it.' },
+    ],
     wordmarkPillStyle: { maxHeight: '15px' },
     images: [
       '/images/hitch/03-product-front.webp',
@@ -96,6 +106,11 @@ const projects = [
     wordmark: '/images/slipstream/00-wordmark.png',
     wordmarkPill: '/images/slipstream/00-wordmark-pill.png',
     wordmarkPillStyle: { maxHeight: '30px' },
+    columns: [
+      { label: 'The Brief', body: 'Choose a car from a collection of 200+ classic American vehicles and use it as inspiration for any product. I photographed and 3D scanned the 1940 Graham Model 108 Sharknose and landed on a desk clock as a product that felt true to the period.' },
+      { label: 'The Car', body: 'The Graham\'s sharknose grille and forward-swept hood give it a sense of motion even standing still. Every control is physical and immediate: that mechanical directness drove the design direction.' },
+      { label: 'The Design', body: 'Two vertical sliders replace the traditional clock face: one for hours, one for minutes. The form commits to the Graham\'s forward rake, and louver detailing along the side references the original hood vents.' },
+    ],
     content: [
       { type: 'image', src: '/images/slipstream/01-hero-front-three-quarter.jpg' },
       { type: 'text', label: 'The Brief', body: 'Our Product Design class visited the NB Center in Allentown, a collection of over 200 classic American cars from roughly the 1920s through the 1940s. The brief was to choose a car that was compelling in some way, photograph and 3D scan it, and use it as the basis for any product of our choosing.' },
@@ -164,8 +179,13 @@ function CircleButton({ onClick, disabled, children }) {
   )
 }
 
-function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasNext }) {
-  const [titleHovered, setTitleHovered] = useState(false)
+function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasNext, nextProject }) {
+  const scrollRef = useRef(null)
+
+  useEffect(() => {
+    if (scrollRef.current) scrollRef.current.scrollTop = 0
+  }, [project])
+
   useEffect(() => {
     const handleKey = (e) => {
       if (e.key === 'Escape') onClose()
@@ -187,111 +207,74 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
-        justifyContent: 'center',
-        padding: '120px 48px 48px',
+        justifyContent: 'flex-start',
+        paddingTop: '50px',
+        paddingLeft: '48px',
+        paddingRight: '48px',
+        paddingBottom: '48px',
       }}
       onClick={onClose}
     >
-      {/* Floating toolbar */}
+      {/* Close button */}
       <div
         className="modal-pill"
         style={{
           position: 'fixed',
-          top: '64px',
-          left: '50%',
-          transform: 'translateX(-50%)',
-          display: 'flex',
-          alignItems: 'center',
-          height: '40px',
-          gap: '2px',
-          backgroundColor: '#fff',
-          borderRadius: '999px',
-          padding: '0 8px',
-          boxShadow: '0 2px 20px rgba(0,0,0,0.12)',
-          zIndex: 600,
+          top: '11px',
+          right: '24px',
+          zIndex: 800,
         }}
         onClick={e => e.stopPropagation()}
       >
-        <CircleButton onClick={onPrev} disabled={!hasPrev}>
-          <span className="chevron-left" />
-        </CircleButton>
-
-        <span
-          style={{ position: 'relative', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', padding: '0 8px', height: '40px', minWidth: '60px' }}
-          onMouseEnter={() => setTitleHovered(true)}
-          onMouseLeave={() => setTitleHovered(false)}
-        >
-          <span style={{
-            fontSize: '11px',
-            letterSpacing: '0.04em',
-            color: '#111',
-            whiteSpace: 'nowrap',
-            opacity: titleHovered && project.wordmark ? 0 : 1,
-            transition: 'opacity 0.2s ease',
-          }}>
-            {project.title}
-          </span>
-          {project.wordmark && (
-            <img
-              src={project.wordmarkPill || project.wordmark}
-              alt={project.title}
-              style={{
-                position: 'absolute',
-                height: 'auto',
-                maxHeight: '13px',
-                width: 'auto',
-                maxWidth: '72px',
-                opacity: titleHovered ? 1 : 0,
-                transition: 'opacity 0.2s ease',
-                ...project.wordmarkPillStyle,
-              }}
-            />
-          )}
-        </span>
-
-        <CircleButton onClick={onNext} disabled={!hasNext}>
-          <span className="chevron-right" />
-        </CircleButton>
-
-        <div style={{ width: '1px', height: '18px', backgroundColor: '#E0E0E0', margin: '0 4px', flexShrink: 0 }} />
-
         <CircleButton onClick={onClose}>✕</CircleButton>
       </div>
 
       {/* Scrollable images */}
       <div
+        ref={scrollRef}
         className="hide-scrollbar modal-scroll"
-        style={{ maxWidth: '680px', width: '100%', overflowY: 'auto', maxHeight: 'calc(100vh - 168px)' }}
+        style={{ maxWidth: '680px', width: '100%', overflowY: 'auto', maxHeight: 'calc(100vh - 98px)', paddingTop: '32px' }}
         onClick={e => e.stopPropagation()}
       >
         {/* Project intro header */}
-        <div style={{ marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #D8D8D8' }}>
+        <div style={{ marginBottom: '40px', paddingTop: '8px', paddingBottom: '32px', borderBottom: '1px solid #D8D8D8' }}>
           {project.wordmark ? (
             <img src={project.wordmark} alt={project.title} style={{ height: project.wordmarkHeaderHeight || '44px', width: 'auto', display: 'block', marginBottom: '20px', marginLeft: project.wordmarkHeaderOffset || '0px' }} />
           ) : (
             <div style={{ fontSize: '20px', fontWeight: 600, color: '#111', marginBottom: '16px' }}>{project.title}</div>
           )}
-          <p style={{ fontSize: 'clamp(16px, 2.2vw, 20px)', fontWeight: 500, color: '#111', lineHeight: 1.5, marginBottom: '28px' }}>
+          <p style={{ fontSize: 'clamp(17px, 2.4vw, 22px)', fontWeight: 500, color: '#111', lineHeight: 1.5, marginBottom: '28px' }}>
             {project.description}
           </p>
           <div style={{ display: 'flex', gap: '32px', flexWrap: 'wrap' }}>
             {project.materials?.length > 0 && (
               <div>
-                <div style={{ fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Materials</div>
-                <div style={{ fontSize: '12px', color: '#444', lineHeight: 1.6 }}>{project.materials.join(', ')}</div>
+                <div style={{ fontSize: '12px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Materials</div>
+                <div style={{ fontSize: '15px', color: '#444', lineHeight: 1.6 }}>{project.materials.join(', ')}</div>
               </div>
             )}
             {project.techniques?.length > 0 && (
               <div>
-                <div style={{ fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Methods</div>
-                <div style={{ fontSize: '12px', color: '#444', lineHeight: 1.6 }}>{project.techniques.join(', ')}</div>
+                <div style={{ fontSize: '12px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Methods</div>
+                <div style={{ fontSize: '15px', color: '#444', lineHeight: 1.6 }}>{project.techniques.join(', ')}</div>
               </div>
             )}
             <div>
-              <div style={{ fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Year</div>
-              <div style={{ fontSize: '12px', color: '#444', lineHeight: 1.6 }}>{project.year}</div>
+              <div style={{ fontSize: '12px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Year</div>
+              <div style={{ fontSize: '15px', color: '#444', lineHeight: 1.6 }}>{project.year}</div>
             </div>
           </div>
+
+          {project.columns?.length > 0 && (
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px', marginTop: '32px', paddingTop: '32px', borderTop: '1px solid #D8D8D8' }}>
+              {project.columns.map((col, i) => (
+                <div key={i}>
+                  <div style={{ fontWeight: 600, fontSize: '15px', color: '#111', marginBottom: '8px' }}>{col.label}:</div>
+                  <p style={{ fontSize: '15px', lineHeight: 1.7, color: '#444' }}>{col.body}</p>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
 
         {(project.content || project.images.map(src => ({ type: 'image', src }))).map((item, i) => {
@@ -308,11 +291,11 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
             return (
               <div key={i} style={{ margin: '40px 0 32px', paddingLeft: '20px', borderLeft: '1px solid #C8C8C8' }}>
                 {item.label && (
-                  <div style={{ fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '10px' }}>
+                  <div style={{ fontSize: '12px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '10px' }}>
                     {item.label}
                   </div>
                 )}
-                <p style={{ fontSize: '13px', lineHeight: '1.85', color: '#444' }}>{item.body}</p>
+                <p style={{ fontSize: '15px', lineHeight: '1.85', color: '#444' }}>{item.body}</p>
               </div>
             )
           }
@@ -335,6 +318,20 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
             </div>
           )
         })}
+
+        {/* Next project footer */}
+        {hasNext && (
+          <div
+            onClick={onNext}
+            style={{ marginTop: '64px', paddingTop: '32px', borderTop: '1px solid #D8D8D8', display: 'flex', alignItems: 'center', justifyContent: 'space-between', cursor: 'pointer', paddingBottom: '8px' }}
+          >
+            <div>
+              <div style={{ fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Next</div>
+              <div style={{ fontSize: '15px', fontWeight: 600, color: '#111' }}>{nextProject?.title}</div>
+            </div>
+            <span className="chevron-right" style={{ width: '10px', height: '10px', borderRightWidth: '2px', borderTopWidth: '2px', marginRight: '4px' }} />
+          </div>
+        )}
       </div>
     </div>
   )
@@ -350,6 +347,8 @@ export default function Home() {
     if (closingRef.current || !selectedRef.current) return
     closingRef.current = true
     setClosing(true)
+    document.body.style.overflow = ''
+    document.body.classList.remove('modal-open')
     setTimeout(() => {
       setSelected(null)
       setClosing(false)
@@ -362,6 +361,8 @@ export default function Home() {
   const openModal = (project) => {
     selectedRef.current = project
     setSelected(project)
+    document.body.style.overflow = 'hidden'
+    document.body.classList.add('modal-open')
     history.pushState({ modal: true }, '')
   }
 
@@ -396,6 +397,7 @@ export default function Home() {
           hasNext={idx < projects.length - 1}
           onPrev={() => setSelected(projects[idx - 1])}
           onNext={() => setSelected(projects[idx + 1])}
+          nextProject={idx < projects.length - 1 ? projects[idx + 1] : null}
         />
       )}
     </main>

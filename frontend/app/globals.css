@@ -27,6 +27,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+body.modal-open footer {
+  display: none;
+}
+
 ::selection {
   background: #111;
   color: #fff;
@@ -141,9 +145,9 @@ main {
   .card-image-wrapper { width: 80% !important; }
 
   /* Modal */
-  .modal-outer { padding: 72px 16px 32px !important; }
-  .modal-pill  { top: 14px !important; }
-  .modal-scroll  { max-width: 100% !important; max-height: calc(100vh - 90px) !important; }
+  .modal-outer { padding: 50px 16px 32px !important; }
+  .modal-pill  { top: 11px !important; right: 12px !important; }
+  .modal-scroll  { max-width: 100% !important; max-height: calc(100vh - 82px) !important; }
 
 
   /* About */
