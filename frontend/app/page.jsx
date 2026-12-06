@@ -263,7 +263,7 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
         {/* Project intro header */}
         <div style={{ marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #D8D8D8' }}>
           {project.wordmark ? (
-            <img src={project.wordmark} alt={project.title} style={{ height: 'auto', maxHeight: '36px', width: 'auto', display: 'block', marginBottom: '20px', ...project.wordmarkStyle }} />
+            <img src={project.wordmark} alt={project.title} style={{ height: '44px', width: 'auto', display: 'block', marginBottom: '20px' }} />
           ) : (
             <div style={{ fontSize: '20px', fontWeight: 600, color: '#111', marginBottom: '16px' }}>{project.title}</div>
           )}
