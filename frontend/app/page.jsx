@@ -303,6 +303,31 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
           <p style={{ fontSize: '12px', lineHeight: '1.8', color: '#555' }}>{project.description}</p>
         </div>
 
+        {/* Project intro header */}
+        <div style={{ marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid #D8D8D8' }}>
+          <p style={{ fontSize: 'clamp(16px, 2.2vw, 20px)', fontWeight: 500, color: '#111', lineHeight: 1.5, marginBottom: '28px' }}>
+            {project.description}
+          </p>
+          <div style={{ display: 'flex', gap: '32px', flexWrap: 'wrap' }}>
+            {project.materials?.length > 0 && (
+              <div>
+                <div style={{ fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Materials</div>
+                <div style={{ fontSize: '12px', color: '#444', lineHeight: 1.6 }}>{project.materials.join(', ')}</div>
+              </div>
+            )}
+            {project.techniques?.length > 0 && (
+              <div>
+                <div style={{ fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Methods</div>
+                <div style={{ fontSize: '12px', color: '#444', lineHeight: 1.6 }}>{project.techniques.join(', ')}</div>
+              </div>
+            )}
+            <div>
+              <div style={{ fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Year</div>
+              <div style={{ fontSize: '12px', color: '#444', lineHeight: 1.6 }}>{project.year}</div>
+            </div>
+          </div>
+        </div>
+
         {(project.content || project.images.map(src => ({ type: 'image', src }))).map((item, i) => {
           if (item.type === 'image-pair') {
             return (
