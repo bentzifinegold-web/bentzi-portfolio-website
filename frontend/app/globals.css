@@ -159,6 +159,6 @@ main {
   .photo-grid { flex-direction: column !important; }
   .photo-grid > div { flex: none !important; }
 
-  /* NavBar name -- tighten on small screens */
-  .name-split { font-size: 10px !important; }
+  /* NavBar name -- hide on small screens */
+  .nav-name-text { display: none !important; }
 }

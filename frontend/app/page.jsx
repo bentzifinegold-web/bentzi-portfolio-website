@@ -141,28 +141,11 @@ function ProjectCard({ project, onClick }) {
               transition: 'box-shadow 0.3s, transform 0.4s cubic-bezier(0.34, 1.2, 0.64, 1)',
             }}
           />
-          {project.tagline && (
-            <div style={{
-              position: 'absolute',
-              top: '12px',
-              left: '12px',
-              zIndex: 3,
-              backgroundColor: 'rgba(255,255,255,0.30)',
-              padding: '5px 10px',
-              fontSize: '11px',
-              letterSpacing: '0.01em',
-              color: '#111',
-              opacity: hovered ? 1 : 0,
-              transition: 'opacity 0.25s ease',
-              pointerEvents: 'none',
-            }}>
-              {project.tagline}
-            </div>
-          )}
         </div>
         <div className="card-image-wrapper" style={{ width: '45%', marginTop: '16px' }}>
-          <div style={{ fontSize: '14px', fontWeight: 500, color: '#111', letterSpacing: '-0.01em' }}>{project.title}</div>
-          <div style={{ fontSize: '11px', color: '#999', letterSpacing: '0.03em', marginTop: '3px' }}>{project.year} · {project.subtitle}</div>
+          <div style={{ fontSize: '15px', fontWeight: 600, color: '#111', letterSpacing: '-0.01em' }}>{project.title}</div>
+          <div style={{ fontSize: '12px', color: '#777', letterSpacing: '0.02em', marginTop: '4px' }}>{project.year} · {project.subtitle}</div>
+          {project.tagline && <div style={{ fontSize: '12px', color: '#555', marginTop: '4px', lineHeight: 1.5 }}>{project.tagline}</div>}
         </div>
       </div>
     </div>
@@ -406,7 +389,7 @@ export default function Home() {
 
   return (
     <main>
-      <div style={{ textAlign: 'center', padding: '80px 24px 0', fontSize: '15px', color: '#555', lineHeight: 1.7 }}>
+      <div style={{ padding: '72px 48px 0', fontSize: 'clamp(24px, 3.5vw, 40px)', fontWeight: 600, color: '#111', lineHeight: 1.25, letterSpacing: '-0.02em', maxWidth: '700px' }}>
         Hi, I'm Bentzi. A design student making things, messing them up, and redesigning.
       </div>
       {projects.map((p) => (
