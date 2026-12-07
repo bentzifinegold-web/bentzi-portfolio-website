@@ -37,7 +37,7 @@ export default function AboutPage() {
                 onMouseLeave={e => e.currentTarget.style.opacity = '0.7'}>
                 Resume <svg viewBox="0 0 10 10" style={{ display: 'inline-block', width: '0.6em', height: '0.6em', marginLeft: '0.1em', verticalAlign: 'middle' }}><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" fill="none"/></svg>
               </a>
-              <a href="https://www.linkedin.com/in/bentzi-finegold-9004481b1/" target="_blank" rel="noopener noreferrer"
+              <a href="https://www.linkedin.com/in/bentzifinegold/" target="_blank" rel="noopener noreferrer"
                 style={{ fontSize: '14px', color: '#111', textDecoration: 'none', opacity: 0.7, transition: 'opacity 0.2s' }}
                 onMouseEnter={e => e.currentTarget.style.opacity = '1'}
                 onMouseLeave={e => e.currentTarget.style.opacity = '0.7'}>

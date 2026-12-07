@@ -29,7 +29,7 @@ export default function ContactPage() {
 
       <div style={{ marginTop: '32px' }}>
         <a
-          href="https://www.linkedin.com/in/bentzi-finegold-9004481b1/"
+          href="https://www.linkedin.com/in/bentzifinegold/"
           target="_blank"
           rel="noopener noreferrer"
           style={linkStyle}
