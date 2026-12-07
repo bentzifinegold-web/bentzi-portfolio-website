@@ -42,7 +42,7 @@ export default function NavBar() {
       </Link>
 
       <nav style={{ display: 'flex', gap: '2px' }}>
-        <Link href="/" className="btn-pill boom-link" onClick={(e) => { if (pathname === '/') { e.preventDefault(); window.dispatchEvent(new Event('nav-home')) } }}>Work</Link>
+        <Link href="/" className="btn-pill boom-link" onClick={(e) => { if (pathname === '/') { e.preventDefault(); window.dispatchEvent(new Event('nav-home')) } }}>Industrial Design</Link>
         <Link href="/more" className="btn-pill boom-link">More</Link>
         <Link href="/about" className="btn-pill boom-link">Me</Link>
       </nav>
