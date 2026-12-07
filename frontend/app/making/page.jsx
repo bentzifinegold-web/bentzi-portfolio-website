@@ -17,7 +17,6 @@ const items = [
   },
   {
     title: 'Table',
-    subtitle: 'Coffee table',
     image: '/images/table.jpg',
     href: '/making/table',
   },
@@ -61,7 +60,7 @@ export default function MakingPage() {
               )}
             </div>
             <div style={{ fontSize: '15px', fontWeight: 600, color: '#111' }}>{item.title}</div>
-            <div style={{ fontSize: '13px', color: '#888', marginTop: '3px' }}>{item.subtitle}</div>
+            {item.subtitle && <div style={{ fontSize: '13px', color: '#888', marginTop: '3px' }}>{item.subtitle}</div>}
           </Link>
         ))}
       </div>
