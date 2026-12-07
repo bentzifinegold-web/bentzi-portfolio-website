@@ -31,6 +31,7 @@ export default function MoralityCompassPage() {
             key={i}
             style={{
               gridColumn: i === 0 ? '1 / -1' : undefined,
+              aspectRatio: i === 0 ? '16/9' : '4/3',
               borderRadius: '8px',
               overflow: 'hidden',
               backgroundColor: '#F5F5F5',
@@ -39,7 +40,7 @@ export default function MoralityCompassPage() {
             <img
               src={img.src}
               alt={img.alt}
-              style={{ width: '100%', display: 'block', objectFit: 'cover' }}
+              style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover' }}
             />
           </div>
         ))}
