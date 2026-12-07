@@ -15,6 +15,24 @@ const items = [
     image: null,
     href: '#',
   },
+  {
+    title: 'Cutting Board',
+    subtitle: 'Hardwood & resin',
+    image: null,
+    href: '#',
+  },
+  {
+    title: 'Chess Board',
+    subtitle: 'Hardwood',
+    image: null,
+    href: '#',
+  },
+  {
+    title: 'Table',
+    subtitle: 'Live edge walnut',
+    image: null,
+    href: '#',
+  },
 ]
 
 export default function MakingPage() {
