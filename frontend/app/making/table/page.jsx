@@ -40,7 +40,7 @@ export default function TablePage() {
         <img
           src="/images/table.jpg"
           alt="Finished coffee table in front of a gray couch"
-          style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover', objectPosition: 'center 100%' }}
+          style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover', objectPosition: 'center' }}
         />
       </div>
 
