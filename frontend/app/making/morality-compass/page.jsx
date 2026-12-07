@@ -29,7 +29,7 @@ export default function MoralityCompassPage() {
         {[
           { label: 'The Brief', body: 'Create an artifact that, if discovered 100 years from now, would speak to who we are and what we value.' },
           { label: 'The Idea', body: 'A morality compass: even after I\'m gone, the people I love will still have something to guide them in virtue and decision making.' },
-          { label: 'Craft', body: 'Poplar and felt. Laser-cut face and case decoration. Case and compass handmade.' },
+          { label: 'Craft', body: 'Poplar, acrylic, and metal wire. Laser-cut face and case decoration. Case and compass handmade.' },
         ].map(({ label, body }) => (
           <div key={label}>
             <div style={{ fontSize: '11px', fontWeight: 600, color: '#888', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '10px' }}>{label}</div>
