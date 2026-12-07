@@ -22,6 +22,8 @@ const images = [
   { id: 18, src: '/images/photo-beach.jpg' },
   { id: 19, src: '/images/photo-marsh.jpg' },
   { id: 20, src: '/images/photo-sandbar.jpg' },
+  { id: 21, src: '/images/photo-steelworks-exterior.jpg' },
+  { id: 22, src: '/images/photo-steelworks-interior.jpg' },
 ]
 
 function Lightbox({ image, onClose }) {
