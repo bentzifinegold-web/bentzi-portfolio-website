@@ -49,7 +49,7 @@ function Lightbox({ image, onClose }) {
       <div
         style={{
           position: 'fixed',
-          top: '20px',
+          top: '60px',
           left: '50%',
           transform: 'translateX(-50%)',
           display: 'flex',
@@ -58,6 +58,7 @@ function Lightbox({ image, onClose }) {
           gap: '2px',
           backgroundColor: '#fff',
           borderRadius: '999px',
+          zIndex: 800,
           padding: '0 8px',
           boxShadow: '0 2px 20px rgba(0,0,0,0.12)',
           zIndex: 300,
