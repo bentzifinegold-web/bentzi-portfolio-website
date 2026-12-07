@@ -14,8 +14,15 @@ export default function CuttingBoardPage() {
         ← More
       </Link>
 
-      <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '8px' }}>Cutting Board</h1>
-      <p style={{ fontSize: '14px', color: '#888', marginBottom: '40px' }}>Hardwood &amp; resin</p>
+      <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '40px' }}>Cutting Board</h1>
+
+      <div style={{ maxWidth: '640px', margin: '0 auto', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
+        <img
+          src="/images/cutting-board-1.jpg"
+          alt="Handmade wooden cutting board with a curved inlay stripe"
+          style={{ width: '100%', height: 'auto', display: 'block' }}
+        />
+      </div>
     </main>
   )
 }

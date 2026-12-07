@@ -34,8 +34,7 @@ const items = [
   },
   {
     title: 'Cutting Board',
-    subtitle: 'Hardwood & resin',
-    image: null,
+    image: '/images/cutting-board-card.jpg',
     href: '/making/cutting-board',
   },
 ]
