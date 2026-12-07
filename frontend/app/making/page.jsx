@@ -6,13 +6,13 @@ const items = [
   {
     title: 'Photography',
     subtitle: 'Drone & travel',
-    image: '/images/DJI_0224.JPG',
+    image: '/images/photo-steelworks-interior.jpg',
     href: '/photography',
   },
   {
     title: 'Peninsula Bridge',
     subtitle: 'Web platform design',
-    image: '/images/peninsula-bridge/01-sign-in.png',
+    image: '/images/peninsula-bridge/cover.jpg',
     href: '/making/peninsula-bridge',
   },
   {
