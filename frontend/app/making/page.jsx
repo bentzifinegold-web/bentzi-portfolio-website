@@ -33,7 +33,7 @@ const items = [
     href: '/making/chess-board',
   },
   {
-    title: 'Cutting Board',
+    title: 'Cutting Boards',
     image: '/images/cutting-board-card.jpg',
     href: '/making/cutting-board',
   },

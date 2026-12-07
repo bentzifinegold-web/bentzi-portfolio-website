@@ -2,6 +2,11 @@
 
 import Link from 'next/link'
 
+const images = [
+  { src: '/images/cutting-board-1.jpg', alt: 'Paddle-style cutting board with a curved inlay stripe' },
+  { src: '/images/cutting-board-2.jpg', alt: 'Organically shaped maple cutting board with a mahogany inlay' },
+]
+
 export default function CuttingBoardPage() {
   return (
     <main style={{ padding: '48px 48px 80px' }}>
@@ -14,14 +19,14 @@ export default function CuttingBoardPage() {
         ← More
       </Link>
 
-      <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '40px' }}>Cutting Board</h1>
+      <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '40px' }}>Cutting Boards</h1>
 
-      <div style={{ maxWidth: '640px', margin: '0 auto', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
-        <img
-          src="/images/cutting-board-1.jpg"
-          alt="Handmade wooden cutting board with a curved inlay stripe"
-          style={{ width: '100%', height: 'auto', display: 'block' }}
-        />
+      <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px', alignItems: 'start' }}>
+        {images.map((img) => (
+          <div key={img.src} style={{ borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
+            <img src={img.src} alt={img.alt} style={{ width: '100%', height: 'auto', display: 'block' }} />
+          </div>
+        ))}
       </div>
     </main>
   )
