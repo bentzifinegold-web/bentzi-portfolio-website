@@ -4,7 +4,7 @@ import Link from 'next/link'
 
 const images = [
   { src: '/images/cutting-board-1.jpg', alt: 'Paddle-style cutting board with a curved inlay stripe', caption: 'Paddle board with a curved inlay stripe.' },
-  { src: '/images/cutting-board-2.jpg', alt: 'Organically shaped maple cutting board with a mahogany inlay', caption: 'Maple with a mahogany inlay.' },
+  { src: '/images/cutting-board-2.jpg', alt: 'Organically shaped maple cutting board with a mahogany inlay', caption: 'Maple with a mahogany inlay and a hole for hanging.' },
 ]
 
 export default function CuttingBoardPage() {
