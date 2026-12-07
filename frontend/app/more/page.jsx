@@ -13,29 +13,29 @@ const items = [
     title: 'Peninsula Bridge',
     subtitle: 'Web platform design',
     image: '/images/peninsula-bridge/cover.jpg',
-    href: '/making/peninsula-bridge',
+    href: '/more/peninsula-bridge',
   },
   {
     title: 'Coffee Table',
     image: '/images/table.jpg',
-    href: '/making/table',
+    href: '/more/table',
   },
   {
     title: 'Morality Compass',
     subtitle: 'Wood, acrylic & metal wire',
     image: '/images/morality-compass-hero.jpg',
-    href: '/making/morality-compass',
+    href: '/more/morality-compass',
   },
   {
     title: 'Chess Board',
     subtitle: 'Mahogany & maple',
     image: '/images/chess-board-card.jpg',
-    href: '/making/chess-board',
+    href: '/more/chess-board',
   },
   {
     title: 'Cutting Boards',
     image: '/images/cutting-board-card.jpg',
-    href: '/making/cutting-board',
+    href: '/more/cutting-board',
   },
 ]
 

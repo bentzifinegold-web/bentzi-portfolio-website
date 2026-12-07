@@ -12,7 +12,7 @@ export default function TablePage() {
   return (
     <main style={{ padding: '48px 48px 80px' }}>
       <Link
-        href="/making"
+        href="/more"
         style={{ display: 'inline-block', marginBottom: '36px', fontSize: '14px', color: '#555', textDecoration: 'none', opacity: 0.9 }}
         onMouseEnter={e => e.currentTarget.style.opacity = '1'}
         onMouseLeave={e => e.currentTarget.style.opacity = '0.9'}
