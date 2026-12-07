@@ -141,6 +141,7 @@ main {
 
 /* ---- Mobile ---- */
 @media (max-width: 768px) {
+  html, body { overflow-x: hidden; }
   /* Home -- project cards */
   .card-image-wrapper { width: 80% !important; }
 
