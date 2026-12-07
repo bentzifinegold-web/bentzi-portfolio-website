@@ -17,8 +17,8 @@ const items = [
   },
   {
     title: 'Table',
-    subtitle: 'Live edge walnut',
-    image: null,
+    subtitle: 'Coffee table',
+    image: '/images/table.jpg',
     href: '/making/table',
   },
   {
