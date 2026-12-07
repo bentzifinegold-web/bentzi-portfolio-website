@@ -53,7 +53,7 @@ export default function PeninsulaBridgePage() {
           },
           {
             label: 'What I Learned',
-            body: 'My first designs were scrapped for being too complex. I now start every task with the user and ease of use as the main lens, not what looks good to me.',
+            body: 'Design around the real user, and take initiative without waiting for all the answers. When direction was unclear, I brought ideas to Kristen instead of waiting, and she was receptive.',
           },
         ].map(({ label, body }) => (
           <div key={label}>
