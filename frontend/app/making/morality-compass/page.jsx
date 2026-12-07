@@ -5,6 +5,7 @@ import Link from 'next/link'
 const images = [
   { src: '/images/morality-compass-hero.jpg', alt: 'Morality Compass with box, on antique map' },
   { src: '/images/morality-compass.jpg', alt: 'Morality Compass, exhibited 2025' },
+  { src: '/images/morality-compass-box.jpg', alt: 'Engraved walnut box lid on antique map' },
   { src: '/images/morality-compass-face.jpg', alt: 'Compass face with laser-engraved values' },
   { src: '/images/morality-compass-process.jpg', alt: 'Process: turned wood circles and ring before assembly' },
 ]
