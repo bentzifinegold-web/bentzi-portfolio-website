@@ -3,7 +3,7 @@
 import Link from 'next/link'
 
 const buildImages = [
-  { src: '/images/table-shelf.jpg', alt: 'Slatted lower shelf assembled as a panel', caption: 'The lower shelf, assembled as a slatted panel.' },
+  { src: '/images/table-shelf.jpg', alt: 'Tabletop assembled from planks', caption: 'The tabletop, assembled from planks.' },
   { src: '/images/table-frame.jpg', alt: 'Table frame and shelf on sawhorses', caption: 'The frame and shelf on sawhorses.' },
   { src: '/images/table-sanding.jpg', alt: 'Table frame on sawhorses with a sander on top', caption: 'The frame, ready for sanding.' },
 ]
