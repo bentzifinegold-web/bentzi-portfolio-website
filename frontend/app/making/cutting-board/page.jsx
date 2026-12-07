@@ -3,8 +3,8 @@
 import Link from 'next/link'
 
 const images = [
-  { src: '/images/cutting-board-1.jpg', alt: 'Paddle-style cutting board with a curved inlay stripe', caption: 'Paddle board with a curved inlay stripe.' },
-  { src: '/images/cutting-board-2.jpg', alt: 'Organically shaped maple cutting board with a mahogany inlay', caption: 'Maple with a mahogany inlay and a hole for hanging.' },
+  { src: '/images/cutting-board-1.jpg', alt: 'Cheese board with a curved inlay stripe', caption: 'Cheese board with a curved inlay stripe.' },
+  { src: '/images/cutting-board-2.jpg', alt: 'Maple cutting board shaped like Manhattan, with a mahogany inlay for Central Park', caption: 'Maple in the rough shape of Manhattan, with a mahogany inlay for Central Park.' },
 ]
 
 export default function CuttingBoardPage() {
