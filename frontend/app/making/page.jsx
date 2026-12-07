@@ -6,7 +6,7 @@ const items = [
   {
     title: 'Photography',
     subtitle: 'Drone & travel',
-    image: '/images/DJI_0207.JPG',
+    image: '/images/dji_fly_20240512_164816_234_1715525309985_photo_optimized.jpg',
     href: '/photography',
   },
   {
