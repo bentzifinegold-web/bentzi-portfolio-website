@@ -25,7 +25,7 @@ export default function MoralityCompassPage() {
       <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '8px' }}>Morality Compass</h1>
       <p style={{ fontSize: '14px', color: '#888', marginBottom: '40px' }}>Wood, acrylic &amp; metal wire &nbsp;·&nbsp; 2025</p>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px', marginBottom: '48px', paddingBottom: '48px', borderBottom: '1px solid #E8E8E8' }}>
+      <div className="modal-columns" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px', marginBottom: '48px', paddingBottom: '48px', borderBottom: '1px solid #E8E8E8' }}>
         {[
           { label: 'The Brief', body: 'Create an artifact that, if discovered 100 years from now, would speak to who we are and what we value.' },
           { label: 'The Idea', body: 'A morality compass: even after I\'m gone, the people I love will still have something to guide them in virtue and decision making.' },

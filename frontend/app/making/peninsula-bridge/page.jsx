@@ -41,7 +41,7 @@ export default function PeninsulaBridgePage() {
       <p style={{ fontSize: '14px', color: '#888', marginBottom: '40px' }}>Web platform design &nbsp;·&nbsp; Fall 2026</p>
 
       {/* 3-column brief */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px', marginBottom: '48px', paddingBottom: '48px', borderBottom: '1px solid #E8E8E8' }}>
+      <div className="modal-columns" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px', marginBottom: '48px', paddingBottom: '48px', borderBottom: '1px solid #E8E8E8' }}>
         {[
           {
             label: 'The Brief',
@@ -81,7 +81,7 @@ export default function PeninsulaBridgePage() {
         <p style={{ fontSize: '14px', color: '#444', lineHeight: 1.7, margin: '0 0 24px' }}>
           I also pushed for a Spanish option. Kristen confirmed that a large majority of parents speak only Spanish. Student and parent screens are English by default with Spanish as an option. Staff and admin screens are English only due to time constraints.
         </p>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+        <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
           <Screenshot src="/images/peninsula-bridge/06-teacher-dashboard.png" alt="Teacher dashboard" />
           <Screenshot src="/images/peninsula-bridge/14-student-progress.png" alt="Student progress view" />
           <Screenshot src="/images/peninsula-bridge/13-ai-guides-spanish.png" alt="AI guides in Spanish, parent view" />
@@ -93,14 +93,14 @@ export default function PeninsulaBridgePage() {
         <p style={{ fontSize: '14px', color: '#444', lineHeight: 1.7, margin: '0 0 24px' }}>
           We first planned to carry class rosters over from year to year, but Kristen told us classes change every year. I argued for a different model: one directory of all students, with teachers creating their own classes each year and adding students themselves. There are fewer errors, and a student can be moved at any point in the year.
         </p>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+        <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
           <Screenshot src="/images/peninsula-bridge/09-my-classes.png" alt="My Classes: teachers create classes each year" />
           <Screenshot src="/images/peninsula-bridge/08-teacher-caseload.png" alt="Teacher caseload view" />
         </div>
       </Section>
 
       <Section title="More Screens">
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+        <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
           <Screenshot src="/images/peninsula-bridge/15-student-benchmarks.png" alt="Student benchmark ratings" />
           <Screenshot src="/images/peninsula-bridge/16-student-goal-quest.png" alt="Student Goal Quest" />
           <Screenshot src="/images/peninsula-bridge/05-admin-caseload.png" alt="Admin caseload: all students across the program" />
