@@ -277,7 +277,10 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
           )}
         </div>
 
-        {(project.content || project.images.map(src => ({ type: 'image', src }))).map((item, i) => {
+        {(project.content || project.images.map(src => ({ type: 'image', src }))).filter(item => {
+          if (item.type !== 'text' || !item.label || !project.columns?.length) return true
+          return !project.columns.some(col => col.label === item.label)
+        }).map((item, i) => {
           if (item.type === 'image-pair') {
             return (
               <div key={i} style={{ display: 'flex', gap: '8px', marginBottom: '8px' }}>
