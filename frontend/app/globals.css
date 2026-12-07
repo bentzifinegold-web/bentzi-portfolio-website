@@ -163,6 +163,7 @@ main {
   .about-photo-img { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: 60% top !important; display: block !important; }
 
   .modal-columns { grid-template-columns: 1fr !important; gap: 24px !important; }
+  .other-work-grid { grid-template-columns: 1fr !important; }
 
   /* Contact */
   .contact-link { font-size: clamp(1.2rem, 6vw, 2.5rem) !important; }
