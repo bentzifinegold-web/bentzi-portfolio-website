@@ -159,8 +159,8 @@ main {
   /* About */
   .about-layout { display: block !important; height: auto !important; overflow-x: hidden !important; }
   .about-text   { width: 100% !important; padding: 40px 24px !important; }
-  .about-photo  { display: block !important; width: calc(100% - 48px) !important; margin: 0 24px 24px !important; border-radius: 8px !important; overflow: hidden !important; }
-  .about-photo-img { position: static !important; inset: auto !important; width: 100% !important; height: auto !important; object-fit: initial !important; display: block !important; }
+  .about-photo  { display: block !important; width: calc(100% - 48px) !important; margin: 0 24px 24px !important; border-radius: 8px !important; overflow: hidden !important; height: 75vw !important; position: relative !important; }
+  .about-photo-img { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: 60% top !important; display: block !important; }
 
   /* Contact */
   .contact-link { font-size: clamp(1.2rem, 6vw, 2.5rem) !important; }
