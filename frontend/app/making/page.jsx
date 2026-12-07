@@ -33,6 +33,12 @@ const items = [
     image: null,
     href: '#',
   },
+  {
+    title: 'Morality Compass',
+    subtitle: 'Wood, acrylic & metal wire',
+    image: '/images/morality-compass.jpg',
+    href: '#',
+  },
 ]
 
 export default function MakingPage() {
