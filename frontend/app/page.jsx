@@ -17,7 +17,7 @@ const projects = [
     wordmark: '/images/ascent-wordmark.webp',
     wordmarkPillStyle: { maxHeight: '7px' },
     columns: [
-      { label: 'The Brief', body: 'A fidget product with a secondary functional use, made entirely from laser-cut chipboard. We gravitated toward climbers immediately -- they spend a lot of time managing hand fatigue with nothing on the market to help.' },
+      { label: 'The Brief', body: 'A fidget product with a secondary functional use, made entirely from laser-cut chipboard. We gravitated toward climbers immediately. They spend a lot of time managing hand fatigue with nothing on the market to help.' },
       { label: 'The Problem', body: 'Climbers have no good way to stretch or decompress their hands mid-session. Most tools are too bulky to carry to the wall, and nothing designed for it existed.' },
       { label: 'The Outcome', body: 'A hand stretcher shaped like a climbing hold, designed to clip to a harness and use mid-belay. The 45-degree lattice flexes with the hand and resists lateral collapse.' },
     ],
@@ -51,7 +51,7 @@ const projects = [
     wordmark: '/images/hitch/00-wordmark.png',
     wordmarkStyle: { marginLeft: '-25px', width: 'calc(100% + 25px)' },
     columns: [
-      { label: 'The Brief', body: 'Design an assistive product for people with limited hand mobility. The dominant solution on the market -- EasyZip -- required tools to attach, was hard to grip, and came in five sizes just to fit different zippers.' },
+      { label: 'The Brief', body: 'Design an assistive product for people with limited hand mobility. The dominant solution on the market, EasyZip, required tools to attach, was hard to grip, and came in five sizes just to fit different zippers.' },
       { label: 'The Problem', body: 'People with arthritis or limited dexterity struggle with standard zipper tabs. Existing aids were either too fiddly to put on or too visually awkward to want to wear every day.' },
       { label: 'The Outcome', body: 'A clip-on zipper pull that fits any tab without tools and provides a large, easy-to-grip handle. The final form leaned into the zipper\'s identity rather than hiding it.' },
     ],
