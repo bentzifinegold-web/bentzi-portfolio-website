@@ -1,17 +1,19 @@
 import { ImageResponse } from 'next/og'
 
 export const runtime = 'edge'
-export const alt = 'Bentzi Finegold -- Portfolio'
+export const alt = 'Bentzi Finegold portfolio'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
 export default async function Image() {
-  const [font, logoData] = await Promise.all([
-    fetch('https://fonts.gstatic.com/s/montserrat/v26/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw5aXo.woff2').then(res => res.arrayBuffer()),
-    fetch('https://www.bentzifinegold.com/images/logo.webp').then(res => res.arrayBuffer()),
+  // next/og can't read WOFF2 fonts or WebP images, so use TTF and PNG.
+  const [font400, font500, logoData] = await Promise.all([
+    fetch('https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf').then(res => res.arrayBuffer()),
+    fetch('https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Ew-.ttf').then(res => res.arrayBuffer()),
+    fetch(new URL('../public/images/logo.png', import.meta.url)).then(res => res.arrayBuffer()),
   ])
 
-  const logoSrc = `data:image/webp;base64,${Buffer.from(logoData).toString('base64')}`
+  const logoSrc = `data:image/png;base64,${Buffer.from(logoData).toString('base64')}`
 
   return new ImageResponse(
     (
@@ -27,7 +29,7 @@ export default async function Image() {
           gap: 0,
         }}
       >
-        <img src={logoSrc} style={{ height: 120, width: 'auto', marginBottom: 32, opacity: 0.8 }} />
+        <img src={logoSrc} width={83} height={120} style={{ marginBottom: 32, opacity: 0.8 }} />
         <div
           style={{
             fontFamily: 'Montserrat',
@@ -57,7 +59,10 @@ export default async function Image() {
     ),
     {
       ...size,
-      fonts: [{ name: 'Montserrat', data: font, weight: 500 }],
+      fonts: [
+        { name: 'Montserrat', data: font400, weight: 400 },
+        { name: 'Montserrat', data: font500, weight: 500 },
+      ],
     }
   )
 }
