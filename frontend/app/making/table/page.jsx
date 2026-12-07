@@ -36,11 +36,11 @@ export default function TablePage() {
         ))}
       </div>
 
-      <div style={{ aspectRatio: '16/9', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5', marginBottom: '16px' }}>
+      <div style={{ maxWidth: '640px', margin: '0 auto 16px', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
         <img
-          src="/images/table.jpg"
+          src="/images/table-hero.png"
           alt="Finished coffee table in front of a gray couch"
-          style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover', objectPosition: 'center' }}
+          style={{ width: '100%', height: 'auto', display: 'block' }}
         />
       </div>
 
