@@ -155,7 +155,7 @@ main {
   .about-layout { flex-direction: column !important; height: auto !important; min-height: calc(100vh - 50px); overflow: visible !important; }
   .about-text   { flex: none !important; width: 100% !important; padding: 40px 24px !important; justify-content: flex-start !important; }
   .about-photo  { flex: none !important; width: 100% !important; height: 90vw !important; min-height: 300px; overflow: hidden !important; position: relative !important; }
-  .about-photo-img { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center center !important; }
+  .about-photo-img { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: 70% top !important; }
 
   /* Contact */
   .contact-link { font-size: clamp(1.2rem, 6vw, 2.5rem) !important; }
