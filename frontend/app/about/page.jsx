@@ -1,3 +1,5 @@
+'use client'
+
 export default function AboutPage() {
   return (
     <main>
@@ -23,6 +25,19 @@ export default function AboutPage() {
               Outside of design, I spend my time making music, listening to audiobooks, and sailing whenever
               I get the chance.
             </p>
+            <div style={{ marginTop: '32px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+              <a href="mailto:bentzifinegold@gmail.com" style={{ fontSize: '14px', color: '#111', textDecoration: 'none', opacity: 0.7, transition: 'opacity 0.2s' }}
+                onMouseEnter={e => e.currentTarget.style.opacity = '1'}
+                onMouseLeave={e => e.currentTarget.style.opacity = '0.7'}>
+                bentzifinegold@gmail.com
+              </a>
+              <a href="https://www.linkedin.com/in/bentzi-finegold-9004481b1/" target="_blank" rel="noopener noreferrer"
+                style={{ fontSize: '14px', color: '#111', textDecoration: 'none', opacity: 0.7, transition: 'opacity 0.2s' }}
+                onMouseEnter={e => e.currentTarget.style.opacity = '1'}
+                onMouseLeave={e => e.currentTarget.style.opacity = '0.7'}>
+                LinkedIn <svg viewBox="0 0 10 10" style={{ display: 'inline-block', width: '0.6em', height: '0.6em', marginLeft: '0.1em', verticalAlign: 'middle' }}><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" fill="none"/></svg>
+              </a>
+            </div>
           </div>
         </div>
 
