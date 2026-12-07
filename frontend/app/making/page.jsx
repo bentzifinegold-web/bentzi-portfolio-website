@@ -16,7 +16,7 @@ const items = [
     href: '/making/peninsula-bridge',
   },
   {
-    title: 'Table',
+    title: 'Coffee Table',
     image: '/images/table.jpg',
     href: '/making/table',
   },

@@ -72,9 +72,27 @@ function Lightbox({ image, onClose }) {
 export default function Photography() {
   const [selected, setSelected] = useState(null)
 
-  const col1 = images.filter((_, i) => i % 3 === 0).slice(0, 5)
-  const col2 = [...images.filter((_, i) => i % 3 === 1), ...images.filter((_, i) => i % 3 === 0).slice(5)]
-  const col3 = images.filter((_, i) => i % 3 === 2)
+  const [ratios, setRatios] = useState({})
+
+  useEffect(() => {
+    images.forEach((img) => {
+      const el = new window.Image()
+      el.onload = () => setRatios((r) => ({ ...r, [img.id]: el.naturalHeight / el.naturalWidth }))
+      el.src = img.src
+    })
+  }, [])
+
+  // Masonry: put each photo (in order) into the currently shortest column so
+  // everything sits as high as possible and the bottoms end up even.
+  const cols = [[], [], []]
+  const heights = [0, 0, 0]
+  images.forEach((img, i) => {
+    const h = ratios[img.id] ?? 0.75
+    const target = Object.keys(ratios).length < images.length ? i % 3 : heights.indexOf(Math.min(...heights))
+    cols[target].push(img)
+    heights[target] += h
+  })
+  const [col1, col2, col3] = cols
 
   const renderCol = (col) => (
     <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: '4px' }}>
