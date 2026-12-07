@@ -30,7 +30,7 @@ const items = [
   {
     title: 'Chess Board',
     subtitle: 'Mahogany & maple',
-    image: '/images/chess-board.jpg',
+    image: '/images/chess-board-card.jpg',
     href: '/making/chess-board',
   },
   {
