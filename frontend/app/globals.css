@@ -166,4 +166,7 @@ main {
 
   /* NavBar name -- hide on small screens */
   .nav-name-text { display: none !important; }
+  /* Shorten Photography to Photo on small screens */
+  .nav-photography-link { font-size: 0 !important; }
+  .nav-photography-link::after { content: 'Photos'; font-size: 12px; }
 }

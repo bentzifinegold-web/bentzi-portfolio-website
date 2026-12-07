@@ -22,7 +22,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={montserrat.className} style={{ backgroundColor: '#fff', color: '#111' }}>
         <NavBar />
-        <div style={{ paddingTop: '50px' }}>
+        <div style={{ paddingTop: '50px', overflowX: 'hidden' }}>
           {children}
         </div>
         <footer style={{ display: 'flex', justifyContent: 'center', padding: '48px 0 40px' }}>
