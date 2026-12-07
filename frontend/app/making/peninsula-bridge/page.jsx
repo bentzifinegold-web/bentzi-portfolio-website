@@ -27,7 +27,7 @@ function Screenshot({ src, alt, span = false }) {
 
 export default function PeninsulaBridgePage() {
   return (
-    <main style={{ padding: '48px 48px 80px', maxWidth: '1100px' }}>
+    <main style={{ padding: '48px 48px 80px', maxWidth: '1100px', margin: '0 auto' }}>
       <Link
         href="/making"
         style={{ display: 'inline-block', marginBottom: '36px', fontSize: '14px', color: '#555', textDecoration: 'none', opacity: 0.9 }}
