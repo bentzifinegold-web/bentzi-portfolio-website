@@ -37,7 +37,7 @@ export default function TablePage() {
 
       <div style={{ maxWidth: '640px', margin: '0 auto 16px', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
         <img
-          src="/images/table-hero.png"
+          src="/images/table-hero.jpg"
           alt="Finished coffee table in front of a gray couch"
           style={{ width: '100%', height: 'auto', display: 'block' }}
         />

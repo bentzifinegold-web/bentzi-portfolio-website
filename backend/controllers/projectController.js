@@ -12,9 +12,9 @@ const projects = [
       { label: 'Demo 2', url: '#' },
     ],
     images: [
-      '/images/playback1.png',
-      '/images/playback2.png',
-      '/images/playback3.png',
+      '/images/playback1.jpg',
+      '/images/playback2.jpg',
+      '/images/playback3.jpg',
     ],
     gallery: true,
     featured: true,
