@@ -391,24 +391,6 @@ export default function Home() {
         <ProjectCard key={p.id} project={p} onClick={() => openModal(p)} />
       ))}
 
-      {/* Other Work */}
-      <div style={{ padding: '0 48px 80px' }}>
-        <div style={{ borderTop: '1px solid #E0E0E0', paddingTop: '48px', marginTop: '16px' }}>
-          <div style={{ fontSize: '11px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#999', fontWeight: 500, marginBottom: '32px' }}>Other</div>
-          <div className="other-work-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '24px' }}>
-            <a href="/photography" style={{ textDecoration: 'none', color: 'inherit', display: 'block' }}>
-              <div style={{ aspectRatio: '4/3', overflow: 'hidden', borderRadius: '6px', marginBottom: '12px' }}>
-                <img src="/images/DJI_0207.JPG" alt="Photography" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', transition: 'transform 0.4s ease' }}
-                  onMouseEnter={e => e.currentTarget.style.transform = 'scale(1.03)'}
-                  onMouseLeave={e => e.currentTarget.style.transform = 'scale(1)'} />
-              </div>
-              <div style={{ fontSize: '15px', fontWeight: 600, color: '#111' }}>Photography</div>
-              <div style={{ fontSize: '13px', color: '#888', marginTop: '3px' }}>Drone & travel</div>
-            </a>
-          </div>
-        </div>
-      </div>
-
       {selected && (
         <ProjectModal
           project={selected}

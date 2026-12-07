@@ -164,6 +164,7 @@ main {
 
   .modal-columns { grid-template-columns: 1fr !important; gap: 24px !important; }
   .other-work-grid { grid-template-columns: 1fr !important; }
+  .making-grid { grid-template-columns: 1fr !important; }
 
   /* Contact */
   .contact-link { font-size: clamp(1.2rem, 6vw, 2.5rem) !important; }

@@ -44,6 +44,7 @@ export default function NavBar() {
       <nav style={{ display: 'flex', gap: '2px' }}>
         <Link href="/" className="btn-pill boom-link" onClick={(e) => { if (pathname === '/') { e.preventDefault(); window.dispatchEvent(new Event('nav-home')) } }}>Work</Link>
         <Link href="/about" className="btn-pill boom-link">Me</Link>
+        <Link href="/making" className="btn-pill boom-link">Making</Link>
         <Link href="/photography" className="btn-pill boom-link nav-photography-link">Photography</Link>
       </nav>
     </header>
