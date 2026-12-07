@@ -36,7 +36,7 @@ const items = [
   {
     title: 'Morality Compass',
     subtitle: 'Wood, acrylic & metal wire',
-    image: '/images/morality-compass.jpg',
+    image: '/images/morality-compass-hero.jpg',
     href: '/making/morality-compass',
   },
 ]
