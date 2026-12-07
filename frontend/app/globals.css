@@ -139,6 +139,11 @@ main {
   animation: modal-out 0.2s ease forwards;
 }
 
+/* About -- desktop base */
+.about-layout { display: flex; height: calc(100vh - 50px); overflow: hidden; }
+.about-photo  { flex: 1; position: relative; }
+.about-photo-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+
 /* ---- Mobile ---- */
 @media (max-width: 768px) {
   html, body { overflow-x: hidden; }

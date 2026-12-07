@@ -1,7 +1,7 @@
 export default function AboutPage() {
   return (
     <main>
-      <div style={{ display: 'flex', height: 'calc(100vh - 50px)', overflow: 'hidden' }} className="about-layout">
+      <div className="about-layout">
 
         <div className="about-text" style={{
           flex: 1,
@@ -26,20 +26,11 @@ export default function AboutPage() {
           </div>
         </div>
 
-        <div className="about-photo" style={{ flex: 1, position: 'relative' }}>
+        <div className="about-photo">
           <img
             className="about-photo-img"
             src="/images/bentzi-headshot.jpg"
             alt="Bentzi Finegold"
-            style={{
-              position: 'absolute',
-              inset: 0,
-              width: '100%',
-              height: '100%',
-              objectFit: 'cover',
-              objectPosition: 'center top',
-              display: 'block',
-            }}
           />
         </div>
 
