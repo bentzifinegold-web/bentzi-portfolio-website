@@ -30,7 +30,7 @@ const items = [
   {
     title: 'Chess Board',
     subtitle: 'Hardwood',
-    image: null,
+    image: '/images/chess-board.jpg',
     href: '/making/chess-board',
   },
   {

@@ -2,6 +2,12 @@
 
 import Link from 'next/link'
 
+const images = [
+  { src: '/images/chess-board.jpg', alt: 'Finished chess board held in the shop' },
+  { src: '/images/chess-board-detail.jpg', alt: 'Close-up of the glued squares' },
+  { src: '/images/chess-board-process.jpg', alt: 'Glued-up board on the bench before the border' },
+]
+
 export default function ChessBoardPage() {
   return (
     <main style={{ padding: '48px 48px 80px' }}>
@@ -16,6 +22,14 @@ export default function ChessBoardPage() {
 
       <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '8px' }}>Chess Board</h1>
       <p style={{ fontSize: '14px', color: '#888', marginBottom: '40px' }}>Hardwood</p>
+
+      <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>
+        {images.map((img, i) => (
+          <div key={i} style={{ aspectRatio: '3/4', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
+            <img src={img.src} alt={img.alt} style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover' }} />
+          </div>
+        ))}
+      </div>
     </main>
   )
 }
