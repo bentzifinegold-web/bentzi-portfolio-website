@@ -3,9 +3,9 @@
 import Link from 'next/link'
 
 const images = [
-  { src: '/images/chess-board.jpg', alt: 'Finished chess board held in the shop' },
+  { src: '/images/chess-board.jpg', alt: 'Finished chess board held in the shop', caption: 'The finished board.' },
   { src: '/images/chess-board-detail.jpg', alt: 'Close-up of the glued squares', caption: 'My table saw cuts were not perfectly square, so small gaps showed up between the squares. I filled them with a mix of sawdust and wood glue.' },
-  { src: '/images/chess-board-process.jpg', alt: 'Glued-up board on the bench before the border', pos: '0% center' },
+  { src: '/images/chess-board-process.jpg', alt: 'Glued-up board on the bench before the border', pos: '0% center', caption: 'The squares glued up before the border went on.' },
 ]
 
 export default function ChessBoardPage() {
