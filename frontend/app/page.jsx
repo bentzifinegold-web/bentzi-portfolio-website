@@ -10,6 +10,7 @@ const projects = [
     wordmarkHeaderHeight: '44px',
     year: '2025',
     subtitle: 'Climbing Hand Stretcher',
+    team: 'With Meritt. We collaborated throughout. I focused on the object, she focused on the packaging.',
     description: 'Ascent is a hand stretcher designed for rock climbers: to warm up before a session, manage fatigue mid-climb, and recover after. Its lasercut chipboard lattice massages and stretches the hand to restore grip strength.',
     materials: ['Chipboard', 'Digital Manufacturing'],
     techniques: ['Digital Design', 'CNC Fabrication', 'Ergonomic Engineering'],
@@ -257,6 +258,12 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
               <div>
                 <div style={{ fontSize: '12px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Methods</div>
                 <div style={{ fontSize: '15px', color: '#444', lineHeight: 1.6 }}>{project.techniques.join(', ')}</div>
+              </div>
+            )}
+            {project.team && (
+              <div>
+                <div style={{ fontSize: '12px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', fontWeight: 500, marginBottom: '6px' }}>Team</div>
+                <div style={{ fontSize: '15px', color: '#444', lineHeight: 1.6 }}>{project.team}</div>
               </div>
             )}
             <div>
