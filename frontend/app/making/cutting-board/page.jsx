@@ -3,8 +3,8 @@
 import Link from 'next/link'
 
 const images = [
-  { src: '/images/cutting-board-1.jpg', alt: 'Paddle-style cutting board with a curved inlay stripe' },
-  { src: '/images/cutting-board-2.jpg', alt: 'Organically shaped maple cutting board with a mahogany inlay' },
+  { src: '/images/cutting-board-1.jpg', alt: 'Paddle-style cutting board with a curved inlay stripe', caption: 'Paddle board with a curved inlay stripe.' },
+  { src: '/images/cutting-board-2.jpg', alt: 'Organically shaped maple cutting board with a mahogany inlay', caption: 'Maple with a mahogany inlay.' },
 ]
 
 export default function CuttingBoardPage() {
@@ -23,8 +23,11 @@ export default function CuttingBoardPage() {
 
       <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px', alignItems: 'start' }}>
         {images.map((img) => (
-          <div key={img.src} style={{ borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
-            <img src={img.src} alt={img.alt} style={{ width: '100%', height: 'auto', display: 'block' }} />
+          <div key={img.src}>
+            <div style={{ borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
+              <img src={img.src} alt={img.alt} style={{ width: '100%', height: 'auto', display: 'block' }} />
+            </div>
+            <p style={{ fontSize: '13px', color: '#888', marginTop: '10px', lineHeight: 1.5 }}>{img.caption}</p>
           </div>
         ))}
       </div>
