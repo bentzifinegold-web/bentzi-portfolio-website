@@ -385,7 +385,7 @@ export default function Home() {
   return (
     <main>
       <div style={{ padding: '72px 48px 0', fontSize: 'clamp(24px, 3.5vw, 40px)', fontWeight: 600, color: '#111', lineHeight: 1.25, letterSpacing: '-0.02em', maxWidth: '700px', textAlign: 'center', margin: '0 auto' }}>
-        Hi, I'm Bentzi. A design student making things, messing them up, and redesigning.
+        I'm Bentzi, an industrial design student at Lehigh University. Here's some of my work.
       </div>
       {projects.map((p) => (
         <ProjectCard key={p.id} project={p} onClick={() => openModal(p)} />
