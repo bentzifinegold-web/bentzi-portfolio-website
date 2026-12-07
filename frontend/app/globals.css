@@ -152,8 +152,8 @@ main {
 
   /* About */
   .about-layout { flex-direction: column !important; height: auto !important; overflow: hidden !important; min-height: calc(100vh - 50px); }
-  .about-photo  { flex: none !important; height: 90vw !important; min-height: 300px; width: 100vw !important; margin-left: calc(-1 * ((100vw - 100%) / 2)) !important; overflow: hidden !important; position: relative !important; }
-  .about-photo img { object-position: center center !important; }
+  .about-photo  { flex: none !important; height: 90vw !important; min-height: 300px; width: 100% !important; overflow: hidden !important; }
+  .about-photo img { position: static !important; width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center center !important; }
   .about-text   { flex: none !important; padding: 40px 24px !important; justify-content: flex-start !important; }
 
   /* Contact */
