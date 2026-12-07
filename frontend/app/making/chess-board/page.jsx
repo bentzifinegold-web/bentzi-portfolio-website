@@ -4,7 +4,7 @@ import Link from 'next/link'
 
 const images = [
   { src: '/images/chess-board.jpg', alt: 'Finished chess board held in the shop' },
-  { src: '/images/chess-board-detail.jpg', alt: 'Close-up of the glued squares' },
+  { src: '/images/chess-board-detail.jpg', alt: 'Close-up of the glued squares', caption: 'My table saw cuts were not perfectly square, so small gaps showed up between the squares. I filled them with a mix of sawdust and wood glue.' },
   { src: '/images/chess-board-process.jpg', alt: 'Glued-up board on the bench before the border', pos: '0% center' },
 ]
 
@@ -36,10 +36,13 @@ export default function ChessBoardPage() {
         ))}
       </div>
 
-      <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>
+      <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px', alignItems: 'start' }}>
         {images.map((img, i) => (
-          <div key={i} style={{ aspectRatio: '5/6', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
-            <img src={img.src} alt={img.alt} style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover', objectPosition: img.pos || 'center' }} />
+          <div key={i}>
+            <div style={{ aspectRatio: '5/6', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
+              <img src={img.src} alt={img.alt} style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover', objectPosition: img.pos || 'center' }} />
+            </div>
+            {img.caption && <p style={{ fontSize: '13px', color: '#666', lineHeight: 1.6, margin: '12px 0 0' }}>{img.caption}</p>}
           </div>
         ))}
       </div>
