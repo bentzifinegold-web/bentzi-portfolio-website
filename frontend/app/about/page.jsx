@@ -22,7 +22,7 @@ export default function AboutPage() {
               an idea to something real, and I'm still learning something new with every project.
             </p>
             <p>
-              Outside of design, I spend my time making music, listening to audiobooks, and sailing whenever
+              Outside of design, I spend my time making music, reading, and sailing whenever
               I get the chance.
             </p>
             <div style={{ marginTop: '32px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
