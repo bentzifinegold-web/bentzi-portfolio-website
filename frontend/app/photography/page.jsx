@@ -47,25 +47,15 @@ function Lightbox({ image, onClose }) {
       }}
     >
       <div
-        style={{
-          position: 'fixed',
-          top: '60px',
-          left: '50%',
-          transform: 'translateX(-50%)',
-          display: 'flex',
-          alignItems: 'center',
-          height: '40px',
-          gap: '2px',
-          backgroundColor: '#fff',
-          borderRadius: '999px',
-          zIndex: 800,
-          padding: '0 8px',
-          boxShadow: '0 2px 20px rgba(0,0,0,0.12)',
-          zIndex: 300,
-        }}
+        style={{ position: 'fixed', top: '60px', left: '32px', zIndex: 800 }}
         onClick={e => e.stopPropagation()}
       >
-        <button className="btn-circle" onClick={onClose}>✕</button>
+        <button onClick={onClose} style={{ background: 'none', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '6px', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#999', padding: 0 }}
+          onMouseEnter={e => e.currentTarget.style.color = '#111'}
+          onMouseLeave={e => e.currentTarget.style.color = '#999'}>
+          <span style={{ display: 'inline-block', width: '10px', height: '10px', borderLeftWidth: '1.5px', borderBottomWidth: '1.5px', borderStyle: 'solid', borderColor: 'currentColor', borderRight: 'none', borderTop: 'none', transform: 'rotate(45deg)', marginRight: '2px' }} />
+          Back
+        </button>
       </div>
       <img
         src={image.src}
