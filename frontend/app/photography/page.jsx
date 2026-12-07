@@ -43,16 +43,16 @@ function Lightbox({ image, onClose }) {
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
-        padding: '80px 32px 32px',
+        padding: '50px 32px 32px',
       }}
     >
       <div
-        style={{ position: 'fixed', top: '60px', left: '32px', zIndex: 800 }}
+        style={{ position: 'fixed', top: '62px', left: '32px', zIndex: 800 }}
         onClick={e => e.stopPropagation()}
       >
-        <button onClick={onClose} style={{ background: 'none', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '6px', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#999', padding: 0 }}
+        <button onClick={onClose} style={{ background: 'none', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '6px', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#555', padding: 0 }}
           onMouseEnter={e => e.currentTarget.style.color = '#111'}
-          onMouseLeave={e => e.currentTarget.style.color = '#999'}>
+          onMouseLeave={e => e.currentTarget.style.color = '#555'}>
           <span style={{ display: 'inline-block', width: '10px', height: '10px', borderLeftWidth: '1.5px', borderBottomWidth: '1.5px', borderStyle: 'solid', borderColor: 'currentColor', borderRight: 'none', borderTop: 'none', transform: 'rotate(45deg)', marginRight: '2px' }} />
           Back
         </button>
