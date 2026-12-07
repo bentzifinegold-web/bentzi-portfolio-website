@@ -10,10 +10,10 @@ const items = [
     href: '/photography',
   },
   {
-    title: 'Websites',
-    subtitle: 'Design & development',
+    title: 'Peninsula Bridge',
+    subtitle: 'Web platform design',
     image: '/images/peninsula-bridge/01-sign-in.png',
-    href: '/making/websites',
+    href: '/making/peninsula-bridge',
   },
   {
     title: 'Cutting Board',

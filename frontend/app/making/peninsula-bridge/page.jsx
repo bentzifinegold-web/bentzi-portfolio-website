@@ -25,26 +25,7 @@ function Screenshot({ src, alt, span = false }) {
   )
 }
 
-function Placeholder({ label, span = false }) {
-  return (
-    <div style={{
-      gridColumn: span ? '1 / -1' : undefined,
-      aspectRatio: '16/9',
-      borderRadius: '8px',
-      backgroundColor: '#F5F5F5',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      fontSize: '13px',
-      color: '#AAA',
-      border: '1px solid #E8E8E8',
-    }}>
-      {label}
-    </div>
-  )
-}
-
-export default function WebsitesPage() {
+export default function PeninsulaBridgePage() {
   return (
     <main style={{ padding: '48px 48px 80px', maxWidth: '1100px' }}>
       <Link
@@ -115,16 +96,6 @@ export default function WebsitesPage() {
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
           <Screenshot src="/images/peninsula-bridge/09-my-classes.png" alt="My Classes: teachers create classes each year" />
           <Screenshot src="/images/peninsula-bridge/08-teacher-caseload.png" alt="Teacher caseload view" />
-        </div>
-      </Section>
-
-      <Section title="The Setback">
-        <p style={{ fontSize: '14px', color: '#444', lineHeight: 1.7, margin: '0 0 24px' }}>
-          My first website designs were scrapped because they were too complicated and not intuitive enough. I had been designing for what looked good to me instead of what made sense to the person using it. After that, I started every task by asking who is using this and what do they need first.
-        </p>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
-          <Placeholder label="Early scrapped design [TODO]" />
-          <Placeholder label="Revised design [TODO]" />
         </div>
       </Section>
 
