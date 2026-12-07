@@ -36,7 +36,7 @@ export default function ContactPage() {
           onMouseEnter={e => e.currentTarget.style.opacity = '0.4'}
           onMouseLeave={e => e.currentTarget.style.opacity = '1'}
         >
-          LinkedIn ↗
+          LinkedIn <svg viewBox="0 0 10 10" style={{ display: 'inline-block', width: '0.6em', height: '0.6em', marginLeft: '0.1em', verticalAlign: 'middle' }}><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" fill="none"/></svg>
         </a>
       </div>
 
