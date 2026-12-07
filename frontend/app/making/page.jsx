@@ -16,16 +16,16 @@ const items = [
     href: '/making/peninsula-bridge',
   },
   {
+    title: 'Table',
+    subtitle: 'Live edge walnut',
+    image: null,
+    href: '/making/table',
+  },
+  {
     title: 'Morality Compass',
     subtitle: 'Wood, acrylic & metal wire',
     image: '/images/morality-compass-hero.jpg',
     href: '/making/morality-compass',
-  },
-  {
-    title: 'Cutting Board',
-    subtitle: 'Hardwood & resin',
-    image: null,
-    href: '/making/cutting-board',
   },
   {
     title: 'Chess Board',
@@ -34,10 +34,10 @@ const items = [
     href: '/making/chess-board',
   },
   {
-    title: 'Table',
-    subtitle: 'Live edge walnut',
+    title: 'Cutting Board',
+    subtitle: 'Hardwood & resin',
     image: null,
-    href: '/making/table',
+    href: '/making/cutting-board',
   },
 ]
 
