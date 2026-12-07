@@ -266,7 +266,7 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
           </div>
 
           {project.columns?.length > 0 && (
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px', marginTop: '32px', paddingTop: '32px', borderTop: '1px solid #D8D8D8' }}>
+            <div className="modal-columns" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px', marginTop: '32px', paddingTop: '32px', borderTop: '1px solid #D8D8D8' }}>
               {project.columns.map((col, i) => (
                 <div key={i}>
                   <div style={{ fontWeight: 600, fontSize: '15px', color: '#111', marginBottom: '8px' }}>{col.label}:</div>

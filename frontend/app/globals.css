@@ -162,6 +162,8 @@ main {
   .about-photo  { display: block !important; width: calc(100% - 48px) !important; margin: 0 24px 24px !important; border-radius: 8px !important; overflow: hidden !important; height: 80vw !important; position: relative !important; }
   .about-photo-img { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: 60% top !important; display: block !important; }
 
+  .modal-columns { grid-template-columns: 1fr !important; gap: 24px !important; }
+
   /* Contact */
   .contact-link { font-size: clamp(1.2rem, 6vw, 2.5rem) !important; }
 
