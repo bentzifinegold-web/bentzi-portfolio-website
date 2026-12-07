@@ -1,0 +1,47 @@
+'use client'
+
+import Link from 'next/link'
+
+const images = [
+  { src: '/images/morality-compass.jpg', alt: 'Morality Compass, finished — exhibited 2025' },
+  { src: '/images/morality-compass-face.jpg', alt: 'Compass face with laser-engraved values' },
+  { src: '/images/morality-compass-process.jpg', alt: 'Process: turned wood circles and ring before assembly' },
+]
+
+export default function MoralityCompassPage() {
+  return (
+    <main style={{ padding: '48px 48px 80px' }}>
+      <Link
+        href="/making"
+        style={{ display: 'inline-block', marginBottom: '36px', fontSize: '14px', color: '#555', textDecoration: 'none', opacity: 0.9 }}
+        onMouseEnter={e => e.currentTarget.style.opacity = '1'}
+        onMouseLeave={e => e.currentTarget.style.opacity = '0.9'}
+      >
+        ← More
+      </Link>
+
+      <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '8px' }}>Morality Compass</h1>
+      <p style={{ fontSize: '14px', color: '#888', marginBottom: '40px' }}>Wood, acrylic &amp; metal wire &nbsp;·&nbsp; 2025</p>
+
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px' }}>
+        {images.map((img, i) => (
+          <div
+            key={i}
+            style={{
+              gridColumn: i === 0 ? '1 / -1' : undefined,
+              borderRadius: '8px',
+              overflow: 'hidden',
+              backgroundColor: '#F5F5F5',
+            }}
+          >
+            <img
+              src={img.src}
+              alt={img.alt}
+              style={{ width: '100%', display: 'block', objectFit: 'cover' }}
+            />
+          </div>
+        ))}
+      </div>
+    </main>
+  )
+}

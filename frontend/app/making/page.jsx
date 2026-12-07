@@ -13,31 +13,31 @@ const items = [
     title: 'Websites',
     subtitle: 'Design & development',
     image: null,
-    href: '#',
+    href: '/making/websites',
   },
   {
     title: 'Cutting Board',
     subtitle: 'Hardwood & resin',
     image: null,
-    href: '#',
+    href: '/making/cutting-board',
   },
   {
     title: 'Chess Board',
     subtitle: 'Hardwood',
     image: null,
-    href: '#',
+    href: '/making/chess-board',
   },
   {
     title: 'Table',
     subtitle: 'Live edge walnut',
     image: null,
-    href: '#',
+    href: '/making/table',
   },
   {
     title: 'Morality Compass',
     subtitle: 'Wood, acrylic & metal wire',
     image: '/images/morality-compass.jpg',
-    href: '#',
+    href: '/making/morality-compass',
   },
 ]
 
