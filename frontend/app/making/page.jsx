@@ -48,6 +48,9 @@ export default function MakingPage() {
         {items.map((item) => (
           <Link key={item.title} href={item.href} style={{ textDecoration: 'none', color: 'inherit', display: 'block' }}>
             <div style={{ aspectRatio: '16/9', overflow: 'hidden', borderRadius: '6px', marginBottom: '14px', backgroundColor: '#F5F5F5' }}>
+              {!item.image ? (
+                <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '13px', color: '#999', letterSpacing: '0.04em' }}>Photos coming soon</div>
+              ) : (
               <img
                 src={item.image}
                 alt={item.title}
@@ -55,6 +58,7 @@ export default function MakingPage() {
                 onMouseEnter={e => e.currentTarget.style.transform = 'scale(1.03)'}
                 onMouseLeave={e => e.currentTarget.style.transform = 'scale(1)'}
               />
+              )}
             </div>
             <div style={{ fontSize: '15px', fontWeight: 600, color: '#111' }}>{item.title}</div>
             <div style={{ fontSize: '13px', color: '#888', marginTop: '3px' }}>{item.subtitle}</div>
