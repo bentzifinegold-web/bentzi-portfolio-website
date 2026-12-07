@@ -91,7 +91,7 @@ export default function PeninsulaBridgePage() {
 
       <Section title="The Roster Decision">
         <p style={{ fontSize: '14px', color: '#444', lineHeight: 1.7, margin: '0 0 24px' }}>
-          Our first idea was to carry class rosters over each year. Kristen told us classes change every year. We redesigned around teachers: a directory of all students, and each year teachers create new classes and add students manually. This reduces errors and means students can be moved at any point. I argued for this approach.
+          We first planned to carry class rosters over from year to year, but Kristen told us classes change every year. I argued for a different model: one directory of all students, with teachers creating their own classes each year and adding students themselves. There are fewer errors, and a student can be moved at any point in the year.
         </p>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
           <Screenshot src="/images/peninsula-bridge/09-my-classes.png" alt="My Classes: teachers create classes each year" />
