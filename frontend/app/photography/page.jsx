@@ -106,7 +106,7 @@ export default function Photography() {
           onMouseEnter={e => e.currentTarget.style.color = '#111'}
           onMouseLeave={e => e.currentTarget.style.color = '#555'}>
           <span style={{ display: 'inline-block', width: '10px', height: '10px', borderLeftWidth: '1.5px', borderBottomWidth: '1.5px', borderStyle: 'solid', borderColor: 'currentColor', borderRight: 'none', borderTop: 'none', transform: 'rotate(45deg)', marginRight: '2px' }} />
-          Making
+          More
         </Link>
         <span style={{ fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#555' }}>/ Photography</span>
       </div>
