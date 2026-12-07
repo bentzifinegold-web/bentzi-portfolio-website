@@ -20,8 +20,7 @@ const items = [
 export default function MakingPage() {
   return (
     <main style={{ padding: '48px 48px 80px' }}>
-      <div style={{ fontSize: '22px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#555', fontWeight: 500, marginBottom: '40px' }}>More</div>
-      <div className="making-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '32px' }}>
+<div className="making-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '32px' }}>
         {items.map((item) => (
           <Link key={item.title} href={item.href} style={{ textDecoration: 'none', color: 'inherit', display: 'block' }}>
             <div style={{ aspectRatio: '4/3', overflow: 'hidden', borderRadius: '6px', marginBottom: '14px', backgroundColor: '#F5F5F5' }}>
