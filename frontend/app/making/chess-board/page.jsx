@@ -23,6 +23,18 @@ export default function ChessBoardPage() {
       <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '8px' }}>Chess Board</h1>
       <p style={{ fontSize: '14px', color: '#888', marginBottom: '40px' }}>Hardwood</p>
 
+      <div className="modal-columns" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '32px', marginBottom: '48px', paddingBottom: '48px', borderBottom: '1px solid #E8E8E8' }}>
+        {[
+          { label: 'The Story', body: 'My great grandfather\'s chessboard is part of our family, and I have been playing on it since I was a kid.' },
+          { label: 'The Idea', body: 'I wanted to build one to add to the collection, so maybe my great grandkids will get to play on it someday.' },
+        ].map(({ label, body }) => (
+          <div key={label}>
+            <div style={{ fontSize: '11px', fontWeight: 600, color: '#888', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '10px' }}>{label}</div>
+            <p style={{ fontSize: '14px', color: '#111', lineHeight: 1.6, margin: 0 }}>{body}</p>
+          </div>
+        ))}
+      </div>
+
       <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>
         {images.map((img, i) => (
           <div key={i} style={{ aspectRatio: '5/6', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
