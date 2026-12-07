@@ -5,7 +5,7 @@ import Link from 'next/link'
 const images = [
   { src: '/images/chess-board.jpg', alt: 'Finished chess board held in the shop' },
   { src: '/images/chess-board-detail.jpg', alt: 'Close-up of the glued squares' },
-  { src: '/images/chess-board-process.jpg', alt: 'Glued-up board on the bench before the border' },
+  { src: '/images/chess-board-process.jpg', alt: 'Glued-up board on the bench before the border', pos: '35% center' },
 ]
 
 export default function ChessBoardPage() {
@@ -25,8 +25,8 @@ export default function ChessBoardPage() {
 
       <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>
         {images.map((img, i) => (
-          <div key={i} style={{ aspectRatio: '3/4', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
-            <img src={img.src} alt={img.alt} style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover' }} />
+          <div key={i} style={{ aspectRatio: '4/5', borderRadius: '8px', overflow: 'hidden', backgroundColor: '#F5F5F5' }}>
+            <img src={img.src} alt={img.alt} style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover', objectPosition: img.pos || 'center' }} />
           </div>
         ))}
       </div>
