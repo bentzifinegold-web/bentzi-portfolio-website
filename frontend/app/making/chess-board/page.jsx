@@ -21,12 +21,13 @@ export default function ChessBoardPage() {
       </Link>
 
       <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '8px' }}>Chess Board</h1>
-      <p style={{ fontSize: '14px', color: '#888', marginBottom: '40px' }}>Hardwood</p>
+      <p style={{ fontSize: '14px', color: '#888', marginBottom: '40px' }}>Mahogany &amp; maple</p>
 
-      <div className="modal-columns" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '32px', marginBottom: '48px', paddingBottom: '48px', borderBottom: '1px solid #E8E8E8' }}>
+      <div className="modal-columns" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px', marginBottom: '48px', paddingBottom: '48px', borderBottom: '1px solid #E8E8E8' }}>
         {[
           { label: 'The Story', body: 'My great grandfather\'s chessboard is part of our family, and I have been playing on it since I was a kid.' },
           { label: 'The Idea', body: 'I wanted to build one to add to the collection, so maybe my great grandkids will get to play on it someday.' },
+          { label: 'Craft', body: 'Mahogany and maple.' },
         ].map(({ label, body }) => (
           <div key={label}>
             <div style={{ fontSize: '11px', fontWeight: 600, color: '#888', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '10px' }}>{label}</div>

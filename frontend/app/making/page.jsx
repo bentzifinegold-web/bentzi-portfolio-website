@@ -29,7 +29,7 @@ const items = [
   },
   {
     title: 'Chess Board',
-    subtitle: 'Hardwood',
+    subtitle: 'Mahogany & maple',
     image: '/images/chess-board.jpg',
     href: '/making/chess-board',
   },
