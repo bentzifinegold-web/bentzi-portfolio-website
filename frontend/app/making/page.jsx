@@ -12,7 +12,7 @@ const items = [
   {
     title: 'Websites',
     subtitle: 'Design & development',
-    image: null,
+    image: '/images/peninsula-bridge/01-sign-in.png',
     href: '/making/websites',
   },
   {
