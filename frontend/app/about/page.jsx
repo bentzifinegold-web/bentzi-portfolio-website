@@ -21,6 +21,10 @@ export default function AboutPage() {
               something in the shop, or figuring it out in CAD. I like the process of taking something from
               an idea to something real, and I'm still learning something new with every project.
             </p>
+            <p style={{ marginBottom: '20px' }}>
+              I think best with my hands. I move from sketches to rough physical prototypes quickly,
+              because I learn more from a bad model in my hand than a perfect one on screen.
+            </p>
             <p>
               Outside of design, I spend my time making music, reading, and sailing whenever
               I get the chance.

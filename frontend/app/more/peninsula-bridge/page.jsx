@@ -99,6 +99,12 @@ export default function PeninsulaBridgePage() {
         </div>
       </Section>
 
+      <Section title="Visual Design">
+        <p style={{ fontSize: '14px', color: '#444', lineHeight: 1.7, margin: 0 }}>
+          The visual design builds on Peninsula Bridge's existing brand. I carried their colors and typography into the platform and adapted them for a data-heavy interface, so staff could move between the app and the rest of the organization's materials without it feeling like a different tool.
+        </p>
+      </Section>
+
       <Section title="More Screens">
         <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
           <Screenshot src="/images/peninsula-bridge/15-student-benchmarks.png" alt="Student benchmark ratings" />
@@ -110,7 +116,7 @@ export default function PeninsulaBridgePage() {
 
       <Section title="Outcome">
         <p style={{ fontSize: '14px', color: '#444', lineHeight: 1.7, margin: 0 }}>
-          The platform launched. Peninsula Bridge now has a system for teachers to track students year over year, with student and parent access built in from the start.
+          The platform launched. Before this, Peninsula Bridge had no way to track student readiness for college. Now staff and teachers follow the progress of 900+ first-generation students in one place, year over year, with student and parent access built in from the start.
         </p>
       </Section>
 
