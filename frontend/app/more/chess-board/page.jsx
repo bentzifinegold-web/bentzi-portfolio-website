@@ -17,7 +17,7 @@ export default function ChessBoardPage() {
         onMouseEnter={e => e.currentTarget.style.opacity = '1'}
         onMouseLeave={e => e.currentTarget.style.opacity = '0.9'}
       >
-        ← Other Work
+        ← More
       </Link>
 
       <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '8px' }}>Chess Board</h1>

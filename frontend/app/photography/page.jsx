@@ -133,7 +133,7 @@ export default function Photography() {
         href="/more"
         style={{ display: 'inline-block', marginBottom: '36px', fontSize: '14px', color: '#555', textDecoration: 'none' }}
       >
-        ← Other Work
+        ← More
       </Link>
 
       <div className="photo-grid" style={{ display: 'flex', gap: '4px', alignItems: 'flex-start' }}>

@@ -1,4 +1,4 @@
-export const metadata = { title: 'Other Work' }
+export const metadata = { title: 'More' }
 
 export default function Layout({ children }) {
   return children
