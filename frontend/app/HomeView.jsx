@@ -361,9 +361,15 @@ export default function HomeView({ initialSlug }) {
       ))}
 
       {/* Experience outside industrial design */}
-      <div className="card-image-wrapper home-also" style={{ width: '52%', margin: '24px auto 0', paddingTop: '24px', borderTop: '1px solid #EBEBEB' }}>
-        <a href="/more/peninsula-bridge" className="home-also-link">
-          <span style={{ color: '#666' }}>Also:</span> UX Design Intern, Peninsula Bridge. Designed a student-readiness platform now used by 900+ first-generation students <span aria-hidden="true">→</span>
+      <div className="card-image-wrapper home-also" style={{ width: '52%', margin: '8px auto 0', paddingTop: '32px', borderTop: '1px solid #EBEBEB' }}>
+        <a href="/more/peninsula-bridge" className="home-also-card">
+          <img src="/images/peninsula-bridge/cover.jpg" alt="" loading="lazy" decoding="async" className="home-also-thumb" />
+          <div>
+            <div style={{ fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#666', fontWeight: 500 }}>Internship · UX Design</div>
+            <div style={{ fontSize: '15px', fontWeight: 600, color: '#111', marginTop: '4px' }}>Peninsula Bridge</div>
+            <div style={{ fontSize: '12px', color: '#555', marginTop: '4px', lineHeight: 1.5 }}>A student-readiness platform used by 900+ first-generation students</div>
+            <div className="project-card-cta" style={{ fontSize: '12px', color: '#111', marginTop: '10px', fontWeight: 500 }}>View project <span aria-hidden="true">→</span></div>
+          </div>
         </a>
       </div>
 
