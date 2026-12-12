@@ -217,8 +217,11 @@ function ProjectModal({ project, closing, onClose, onPrev, onNext, hasPrev, hasN
                   alt={imageAlts[item.src] || ''}
                   loading="lazy"
                   decoding="async"
-                  style={{ width: '100%', height: 'auto', display: 'block', marginBottom: '16px' }}
+                  style={{ width: '100%', height: 'auto', display: 'block', marginBottom: item.caption ? '10px' : '16px' }}
                 />
+                {item.caption && (
+                  <p style={{ fontSize: '13px', color: '#555', lineHeight: 1.6, marginBottom: '24px' }}>{item.caption}</p>
+                )}
               </div>
             )
           })}

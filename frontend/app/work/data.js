@@ -95,7 +95,7 @@ export const projects = [
     subtitle: 'Desk Clock',
     team: 'Solo project',
     description: 'A desk clock drawn from the 1940 Graham Model 108 Sharknose. Two sliding indicators replace the traditional face: one for hours, one for minutes. Manual, period-specific, Riviera Blue.',
-    materials: ['Aluminum', 'Chrome'],
+    materials: ['Aluminum and chrome (renders)', 'PLA (model)'],
     techniques: ['Fusion 360', 'Concept Rendering'],
     images: [
       '/images/slipstream/01-hero-front-three-quarter.jpg',
@@ -113,7 +113,7 @@ export const projects = [
     columns: [
       { label: 'The Brief', body: 'Choose a car from a collection of 200+ classic American vehicles and use it as inspiration for any product. I photographed and 3D scanned the 1940 Graham Model 108 Sharknose and landed on a desk clock as a product that felt true to the period.' },
       { label: 'The Car', body: 'The Graham\'s sharknose grille and forward-swept hood give it a sense of motion even standing still. Every control is physical and immediate: that mechanical directness drove the design direction.' },
-      { label: 'The Design', body: 'Two vertical sliders replace the traditional clock face: one for hours, one for minutes. The form commits to the Graham\'s forward rake, and louver detailing along the side references the original hood vents.' },
+      { label: 'The Design', body: 'Two vertical sliders replace the clock face: one for hours, one for minutes. The body leans forward like the Graham, and the lines on the side come from its hood vents.' },
     ],
     content: [
       { type: 'image', src: '/images/slipstream/01-hero-front-three-quarter.jpg' },
@@ -121,7 +121,8 @@ export const projects = [
       { type: 'image-pair', images: ['/images/slipstream/nb-center-side.jpg', '/images/slipstream/nb-center-grille.jpg', '/images/slipstream/nb-center-headlight.jpg'] },
       { type: 'text', label: 'The Car', body: 'The Graham Model 108 was an easy choice. Its sharknose grille, the way the hood sweeps forward and the whole car seems to lean into motion even standing still, felt like something worth spending time with. I started thinking about a lamp but landed on a clock, which felt more true to the period and more interesting as a design problem.' },
       { type: 'image', src: '/images/slipstream/09-research-spread-11x17.webp' },
-      { type: 'text', label: 'Form', body: 'The defining quality of the Graham is its forward momentum. Early iterations did not capture it well and ended up feeling like they were tipping backward. The final form commits to that forward rake more fully, pulling the silhouette in the direction the car always seemed to be going. The louver detailing along the side references the hood vents on the original.' },
+      { type: 'text', label: 'Form', body: 'The Graham looks like it\'s moving even when it\'s parked. My early versions missed that and looked like they were tipping backward. The final form leans forward a lot more, in the direction the car always seems to be going. The lines on the side come from the hood vents on the original.' },
+      { type: 'image', src: '/images/slipstream/pla-model.jpg', caption: 'A PLA print of the final form, so I could see the lean in person.' },
       { type: 'text', label: 'Earlier Iteration', body: 'The first version did not lean forward enough. Compared to the final, it feels like it is tipping back rather than pushing forward.' },
       { type: 'image', src: '/images/slipstream/05-studio-pair-white.jpg' },
       { type: 'image', src: '/images/slipstream/sketches-composite.png' },
@@ -167,4 +168,5 @@ export const imageAlts = {
   '/images/slipstream/02-desk-scene-top-down.webp': 'Slipstream on a desk, seen from above',
   '/images/slipstream/sketches-new.jpg': 'Slipstream sketches',
   '/images/slipstream/04-desk-scene-wood.jpg': 'Slipstream on a wooden desk',
+  '/images/slipstream/pla-model.jpg': 'White PLA print of the Slipstream form, leaning forward',
 }
