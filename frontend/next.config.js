@@ -8,12 +8,13 @@ const nextConfig = {
       // Old pages, kept in the repo (sTOOL lives in app/projects) but not shown.
       // Temporary redirects so the URLs can be reused later without browser caching.
       { source: '/projects', destination: '/', permanent: false },
+      // Old project-detail URLs now point at the matching /work page.
+      { source: '/projects/2', destination: '/work/ascent', permanent: false },
+      { source: '/projects/3', destination: '/work/slipstream', permanent: false },
+      { source: '/projects/4', destination: '/work/hitch', permanent: false },
       { source: '/projects/:id', destination: '/', permanent: false },
       { source: '/contact', destination: '/about', permanent: false },
     ]
-  },
-  env: {
-    NEXT_PUBLIC_API_URL: process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000',
   },
   images: {
     remotePatterns: [

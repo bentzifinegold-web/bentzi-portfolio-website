@@ -12,18 +12,18 @@ const images = [
 
 export default function MoralityCompassPage() {
   return (
-    <main style={{ padding: '48px 48px 80px' }}>
+    <main className="more-page" style={{ padding: '48px 48px 80px' }}>
       <Link
         href="/more"
         style={{ display: 'inline-block', marginBottom: '36px', fontSize: '14px', color: '#555', textDecoration: 'none', opacity: 0.9 }}
         onMouseEnter={e => e.currentTarget.style.opacity = '1'}
         onMouseLeave={e => e.currentTarget.style.opacity = '0.9'}
       >
-        ← More
+        ← Other Work
       </Link>
 
       <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '8px' }}>Morality Compass</h1>
-      <p style={{ fontSize: '14px', color: '#888', marginBottom: '40px' }}>Wood, acrylic &amp; metal wire &nbsp;·&nbsp; 2025</p>
+      <p style={{ fontSize: '14px', color: '#666', marginBottom: '40px' }}>Poplar, acrylic &amp; metal wire &nbsp;·&nbsp; 2025</p>
 
       <div className="modal-columns" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px', marginBottom: '48px', paddingBottom: '48px', borderBottom: '1px solid #E8E8E8' }}>
         {[
@@ -32,7 +32,7 @@ export default function MoralityCompassPage() {
           { label: 'Craft', body: 'Poplar, acrylic, and metal wire. Laser-cut face and case decoration. Case and compass handmade.' },
         ].map(({ label, body }) => (
           <div key={label}>
-            <div style={{ fontSize: '11px', fontWeight: 600, color: '#888', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '10px' }}>{label}</div>
+            <div style={{ fontSize: '11px', fontWeight: 600, color: '#666', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '10px' }}>{label}</div>
             <p style={{ fontSize: '14px', color: '#111', lineHeight: 1.6, margin: 0 }}>{body}</p>
           </div>
         ))}

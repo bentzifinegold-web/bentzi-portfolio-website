@@ -8,7 +8,7 @@ const montserrat = Montserrat({
 })
 
 export const metadata = {
-  title: 'Bentzi Finegold',
+  title: { default: 'Bentzi Finegold', template: '%s | Bentzi Finegold' },
   description: 'Industrial design portfolio, Lehigh University',
   openGraph: {
     title: 'Bentzi Finegold',
@@ -30,8 +30,13 @@ export default function RootLayout({ children }) {
         <div style={{ paddingTop: '50px', overflowX: 'hidden' }}>
           {children}
         </div>
-        <footer style={{ display: 'flex', justifyContent: 'center', padding: '48px 0 40px' }}>
-          <img src="/images/logo.png" alt="" style={{ height: '32px', width: 'auto', opacity: 0.6 }} />
+        <footer className="site-footer">
+          <img src="/images/logo-small.png" alt="" width="22" height="32" style={{ opacity: 0.6 }} />
+          <nav className="site-footer-links" aria-label="Contact">
+            <a href="mailto:bentzifinegold@gmail.com">bentzifinegold@gmail.com</a>
+            <a href="/Bentzi-Finegold-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+            <a href="https://www.linkedin.com/in/bentzifinegold/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </nav>
         </footer>
       </body>
     </html>

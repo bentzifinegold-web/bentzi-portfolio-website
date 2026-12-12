@@ -5,6 +5,8 @@ import { usePathname } from 'next/navigation'
 
 export default function NavBar() {
   const pathname = usePathname()
+  // Project pages (/work/<slug>) are the home page with a project open.
+  const onHome = pathname === '/' || pathname.startsWith('/work/')
 
   return (
     <header style={{
@@ -22,7 +24,8 @@ export default function NavBar() {
     }}>
       <Link
         href="/"
-        onClick={(e) => { if (pathname === '/') { e.preventDefault(); window.dispatchEvent(new Event('nav-home')) } }}
+        aria-label="Bentzi Finegold, home"
+        onClick={(e) => { if (onHome) { e.preventDefault(); window.dispatchEvent(new Event('nav-home')) } }}
         style={{
           display: 'flex',
           alignItems: 'center',
@@ -37,14 +40,14 @@ export default function NavBar() {
           marginRight: '8px',
         }}
       >
-        <img src="/images/logo.png" alt="" style={{ height: '26px', width: 'auto', display: 'block' }} />
+        <img src="/images/logo-small.png" alt="" width="18" height="26" style={{ display: 'block', flexShrink: 0 }} />
         <span className="nav-name-text">Bentzi Finegold</span>
       </Link>
 
-      <nav style={{ display: 'flex', gap: '2px' }}>
-        <Link href="/" className="btn-pill boom-link" onClick={(e) => { if (pathname === '/') { e.preventDefault(); window.dispatchEvent(new Event('nav-home')) } }}>Industrial Design</Link>
-        <Link href="/more" className="btn-pill boom-link">More</Link>
-        <Link href="/about" className="btn-pill boom-link">Me</Link>
+      <nav className="site-nav" style={{ display: 'flex', gap: '2px' }}>
+        <Link href="/" className="btn-pill boom-link" aria-current={onHome ? 'page' : undefined} onClick={(e) => { if (onHome) { e.preventDefault(); window.dispatchEvent(new Event('nav-home')) } }}>Work</Link>
+        <Link href="/more" className="btn-pill boom-link" aria-current={pathname.startsWith('/more') || pathname === '/photography' ? 'page' : undefined}>Other Work</Link>
+        <Link href="/about" className="btn-pill boom-link" aria-current={pathname === '/about' ? 'page' : undefined}>About</Link>
       </nav>
     </header>
   )

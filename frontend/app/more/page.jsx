@@ -22,7 +22,7 @@ const items = [
   },
   {
     title: 'Morality Compass',
-    subtitle: 'Wood, acrylic & metal wire',
+    subtitle: 'Poplar, acrylic & metal wire',
     image: '/images/morality-compass-hero.jpg',
     href: '/more/morality-compass',
   },
@@ -41,7 +41,7 @@ const items = [
 
 export default function MakingPage() {
   return (
-    <main style={{ padding: '48px 48px 80px' }}>
+    <main className="more-page" style={{ padding: '48px 48px 80px' }}>
 <div className="making-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '32px' }}>
         {items.map((item) => (
           <Link key={item.title} href={item.href} style={{ textDecoration: 'none', color: 'inherit', display: 'block' }}>
@@ -59,7 +59,7 @@ export default function MakingPage() {
               )}
             </div>
             <div style={{ fontSize: '15px', fontWeight: 600, color: '#111' }}>{item.title}</div>
-            {item.subtitle && <div style={{ fontSize: '13px', color: '#888', marginTop: '3px' }}>{item.subtitle}</div>}
+            {item.subtitle && <div style={{ fontSize: '13px', color: '#666', marginTop: '3px' }}>{item.subtitle}</div>}
           </Link>
         ))}
       </div>

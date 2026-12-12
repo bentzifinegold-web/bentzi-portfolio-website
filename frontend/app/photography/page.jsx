@@ -26,6 +26,9 @@ const images = [
   { id: 22, src: '/images/photo-steelworks-interior.jpg' },
 ]
 
+// Grid shows a web-sized copy; the lightbox opens the full-size original.
+const webSrc = (src) => src.replace('/images/', '/images/web/').replace(/\.(jpe?g|png)$/i, '.jpg')
+
 function Lightbox({ image, onClose }) {
   useEffect(() => {
     const handleKey = (e) => { if (e.key === 'Escape') onClose() }
@@ -78,7 +81,7 @@ export default function Photography() {
     images.forEach((img) => {
       const el = new window.Image()
       el.onload = () => setRatios((r) => ({ ...r, [img.id]: el.naturalHeight / el.naturalWidth }))
-      el.src = img.src
+      el.src = webSrc(img.src)
     })
   }, [])
 
@@ -97,14 +100,19 @@ export default function Photography() {
   const renderCol = (col) => (
     <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: '4px' }}>
       {col.map((image) => (
-        <div
+        <button
+          type="button"
           key={image.id}
           onClick={() => setSelected(image)}
-          style={{ cursor: 'pointer', overflow: 'hidden', backgroundColor: '#f5f5f5' }}
+          aria-label="Open photo full size"
+          className="photo-tile"
+          style={{ cursor: 'pointer', overflow: 'hidden', backgroundColor: '#f5f5f5', border: 'none', padding: 0, display: 'block', width: '100%' }}
         >
           <img
-            src={image.src}
+            src={webSrc(image.src)}
             alt=""
+            loading="lazy"
+            decoding="async"
             style={{
               width: '100%',
               height: 'auto',
@@ -114,21 +122,19 @@ export default function Photography() {
             onMouseEnter={e => e.currentTarget.style.transform = 'scale(1.03)'}
             onMouseLeave={e => e.currentTarget.style.transform = 'scale(1)'}
           />
-        </div>
+        </button>
       ))}
     </div>
   )
 
   return (
     <main style={{ minHeight: '100vh', padding: '80px 32px' }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '48px' }}>
-        <Link href="/more" style={{ fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#555', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '6px' }}
-          onMouseEnter={e => e.currentTarget.style.color = '#111'}
-          onMouseLeave={e => e.currentTarget.style.color = '#555'}>
-          <span style={{ display: 'inline-block', width: '10px', height: '10px', borderLeftWidth: '1.5px', borderBottomWidth: '1.5px', borderStyle: 'solid', borderColor: 'currentColor', borderRight: 'none', borderTop: 'none', transform: 'rotate(45deg)', marginRight: '2px' }} />
-          More
-        </Link>
-      </div>
+      <Link
+        href="/more"
+        style={{ display: 'inline-block', marginBottom: '36px', fontSize: '14px', color: '#555', textDecoration: 'none' }}
+      >
+        ← Other Work
+      </Link>
 
       <div className="photo-grid" style={{ display: 'flex', gap: '4px', alignItems: 'flex-start' }}>
         {renderCol(col1)}

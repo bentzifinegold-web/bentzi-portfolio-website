@@ -10,14 +10,14 @@ const buildImages = [
 
 export default function TablePage() {
   return (
-    <main style={{ padding: '48px 48px 80px' }}>
+    <main className="more-page" style={{ padding: '48px 48px 80px' }}>
       <Link
         href="/more"
         style={{ display: 'inline-block', marginBottom: '36px', fontSize: '14px', color: '#555', textDecoration: 'none', opacity: 0.9 }}
         onMouseEnter={e => e.currentTarget.style.opacity = '1'}
         onMouseLeave={e => e.currentTarget.style.opacity = '0.9'}
       >
-        ← More
+        ← Other Work
       </Link>
 
       <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '40px' }}>Coffee Table</h1>
@@ -29,7 +29,7 @@ export default function TablePage() {
           { label: 'Finish', body: 'I wire brushed the wood, then painted on many coats of black tea and vinegar to age it artificially.' },
         ].map(({ label, body }) => (
           <div key={label}>
-            <div style={{ fontSize: '11px', fontWeight: 600, color: '#888', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '10px' }}>{label}</div>
+            <div style={{ fontSize: '11px', fontWeight: 600, color: '#666', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '10px' }}>{label}</div>
             <p style={{ fontSize: '14px', color: '#111', lineHeight: 1.6, margin: 0 }}>{body}</p>
           </div>
         ))}
