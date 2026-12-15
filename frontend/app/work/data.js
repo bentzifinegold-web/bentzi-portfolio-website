@@ -55,7 +55,7 @@ export const projects = [
     columns: [
       { label: 'The Brief', body: 'Design an assistive product for people with limited hand mobility. The dominant solution on the market, EasyZip, required tools to attach, was hard to grip, and came in five sizes just to fit different zippers.' },
       { label: 'The Problem', body: 'People with arthritis or limited dexterity struggle with standard zipper tabs. Existing aids were either too fiddly to put on or too visually awkward to want to wear every day.' },
-      { label: 'The Outcome', body: 'A clip-on zipper pull that fits any tab without tools and provides a large, easy-to-grip handle. The final form leaned into the zipper\'s identity rather than hiding it.' },
+      { label: 'The Outcome', body: 'A clip-on zipper pull that fits any tab without tools and gives you a big handle to grab. TechOWL, the assistive technology program at Temple University, is now reviewing Hitch to replace the zipper aid they give out now.' },
     ],
     wordmarkPillStyle: { maxHeight: '15px' },
     images: [
