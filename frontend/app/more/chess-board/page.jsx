@@ -27,7 +27,7 @@ export default function ChessBoardPage() {
         {[
           { label: 'The Story', body: 'My great grandfather\'s chessboard is part of our family, and I have been playing on it since I was a kid.' },
           { label: 'The Idea', body: 'I wanted to build one to add to the collection, so maybe my great grandkids will get to play on it someday.' },
-          { label: 'Craft', body: 'Mahogany and maple.' },
+          { label: 'Craft', body: 'I cut the mahogany and maple squares, glued them together, then glued on the border and rounded off the edges.' },
         ].map(({ label, body }) => (
           <div key={label}>
             <div style={{ fontSize: '11px', fontWeight: 600, color: '#666', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '10px' }}>{label}</div>
