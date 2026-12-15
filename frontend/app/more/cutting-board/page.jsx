@@ -19,7 +19,10 @@ export default function CuttingBoardPage() {
         ← More
       </Link>
 
-      <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '40px' }}>Cutting Boards</h1>
+      <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#111', marginBottom: '16px' }}>Cutting Boards</h1>
+      <p style={{ fontSize: '14px', color: '#111', lineHeight: 1.7, marginBottom: '40px' }}>
+        The Central Park inlay on the Manhattan board was the hardest part. I cleaned out the pocket by hand with chisels, which was new for me and a lot of fun. It left a few small gaps, so I filled them with maple sawdust and wood glue.
+      </p>
 
       <div className="chess-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px', alignItems: 'start' }}>
         {images.map((img) => (
